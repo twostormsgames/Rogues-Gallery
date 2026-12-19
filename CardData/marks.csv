@@ -1,0 +1,88 @@
+id,type,name,in_pool,hp,shield,attack,chaos_on_defeat,chaos_type,chaos_at_half_hp,rarity,ability_text,short_text,old_text_or_flavor,status_vs_old,notes
+landmark_moms_house,landmark,Mom's House,yes,11,,,1,permanent,1,1,Passive: takes 1 less damage from every source.,1 less damage from all,Old text: Resists 1 dmg from all sources,renamed,Was Cozy Path.
+landmark_ss_anne,landmark,SS Anne,yes,14,,,1,permanent,1,1,Passive: Reveals first and Reveals last do nothing for villains attacking this location.,No Reveals first/last here,Old text: Noone has priority here,renamed,Was Beach.
+landmark_mt_moon,landmark,Mt Moon,yes,16,,,1,permanent,1,1,Passive: Reveal abilities do not trigger for villains at this location.,No Reveal abilities here,Old text: On Reveal abilities don't happen here,renamed,Was Creepy Mines.
+landmark_safari_zone,landmark,Safari Zone,yes,15,,,1,permanent,1,1,Passive: takes 1 less damage from each villain attack.,1 less damage per attack,Old text: Resists 1 dmg from strikes,renamed,Was Forest.
+landmark_power_plant,landmark,Power Plant,yes,18,,,1,permanent,1,3,Reaction: each villain that reveals at this location takes 1 damage.,Reveal here: take 1 damage,Old text: Deal 1 dmg to striking SuperVillains,renamed,Was Lightning Lands.
+landmark_silph_co,landmark,Silph Co,yes,20,,,1,permanent,1,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,Adjacent: 1 less damage,Old text: Nearby Civilians & SuperHeros resist 1 dng when struck,renamed,Was Psychic Plains.
+landmark_pokemon_mansion,landmark,Pokemon Mansion,yes,25,,,1,permanent,1,2,Passive: villains with Reveals first deal +1 damage to this landmark.,Reveals first: +1 damage,Old text: Cards with priority deal 1 more dmg here when striking,renamed,Was Volcano.
+landmark_garys_house,landmark,Gary's House,yes,15,,,1,permanent,1,1,"Defend: if the attacker is a rogue, raise chaos by 1.",Rogue attacks: +1 chaos,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_pokecenter,landmark,Pokecenter,yes,14,,,1,permanent,1,1,"Round End: heal 1 on every villain at this location.",Round end: heal 1 all here,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_pokemart,landmark,Pokemart,yes,12,,,1,permanent,1,1,Defend: the first attacker each round makes its owner draw 1 card.,First attacker draws 1,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_gym,landmark,Gym,yes,20,,,1,permanent,1,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,Heroes nearby: +1 damage,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_bills_house,landmark,Bill's House,yes,11,,,1,permanent,1,1,"Reaction: when an ability moves a card to this location, that card gains Shield 1 this round.",Moved here: +Shield 1,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_celadon_store,landmark,Celadon Store,yes,13,,,1,permanent,1,1,"Defeat: each player discards the leftmost card in their hand, then draws 1 card.","Falls: all discard 1, draw 1","New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_lavender_tower,landmark,Lavender Tower,yes,15,,,1,permanent,1,2,"Reaction: when a villain is defeated at this location, raise chaos by 1.",Defeats here: +1 chaos,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_cycling_road,landmark,Cycling Road,yes,11,,,1,permanent,1,1,Reaction: a villain moved onto this location by an ability has +1 power this turn.,Moved here: +1 power,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_oaks_lab,landmark,Oak's Lab,yes,12,,,1,permanent,1,1,Passive: abilities that draw cards draw 1 more card.,Every draw: +1 card,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_indigo_plateau,landmark,Indigo Plateau,yes,22,,,1,permanent,1,4,Passive: villains at this location with power 3 or more have +1 power.,Power 3+: +1 power,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_seafoam_islands,landmark,Seafoam Islands,yes,13,,,1,permanent,1,3,Defend: the attacker has -1 power this turn.,Attackers: -1 power,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_victory_road,landmark,Victory Road,yes,18,,,1,permanent,1,3,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",Power 1-2 attackers take 1,"New landmark, ability invented.",new,HP and ability are suggestions.
+landmark_cerulean_cave,landmark,Cerulean Cave,yes,17,,,1,permanent,1,5,"Round End: ping 1 to the villain with the lowest power at this location.",Round end: ping 1 weakest,"New landmark, ability invented.",new,HP and ability are suggestions.
+hero_dragonite,hero,Dragonite,yes,8,1,2,2,permanent,,6,Passive: takes 1 less damage from each villain attack.,,,kept,
+hero_electabuzz,hero,Electabuzz,yes,5,,3,0,permanent,,1,Reaction: each villain that reveals at this location takes 1 damage.,,He go Bzzt,kept,
+hero_hitmonchan,hero,Hitmonchan,yes,6,1,1,1,permanent,,1,Attack: ping 1 to the strongest villain at this location.,,He Make-A Da Punchy,kept,
+hero_hitmonlee,hero,Hitmonlee,yes,3,,3,1,permanent,,1,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",,He Make-A Da Kicky,kept,
+hero_kangaskhan,hero,Kangaskhan,yes,6,2,2,1,permanent,,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,,Protecting the little ones!,kept,
+hero_lickitung,hero,Lickitung,yes,5,,2,0,permanent,,1,Defeat: ping 1 to every villain at this location.,,Just don't think about it too hard,kept,
+hero_machamp,hero,Machamp,yes,7,1,2,1,permanent,,1,Attack: ping 1 to the strongest villain at this location.,,He Da Big Boy,kept,
+hero_omastar,hero,Omastar,yes,4,2,2,1,permanent,,1,Defend: the attacker takes 1 damage.,,Praise Lord Helix,kept,
+hero_primeape,hero,Primeape,yes,5,,4,1,permanent,,1,Attack: ping 1 to the weakest villain at this location.,,He Do Da Monkey-Foo,kept,
+hero_poliwrath,hero,Poliwrath,yes,4,2,2,1,permanent,,1,"Defeat: push all villains away, if possible.",,He Swirla-roo,kept,In the pool since 2026-12-14 (owner).
+hero_kabutops,hero,Kabutops,yes,4,,3,1,permanent,,1,"Defend: if the attacker's power is 1 or less, it takes 1 damage.",,He Make-A Da Slicey,moved,"Replaces the second Electabuzz. Moved over from the villains, where it was a 3/4 supervillain with chaos 2. Attack 5 is a suggestion."
+hero_aerodactyl,hero,Aerodactyl,yes,5,,2,1,permanent,,1,"Defeat: push all villains away, if possible.",,,moved,"Was a commander (old SV 1/5, chaos blank). Stats are suggestions."
+hero_lapras,hero,Lapras,yes,7,1,1,1,permanent,,1,Passive: takes 1 less damage from each villain attack.,,,moved,Was a commander (old SV 3/5). Stats are suggestions.
+hero_pinsir,hero,Pinsir,yes,5,,2,1,permanent,,1,Attack: ping 1 to the strongest villain at this location.,,,moved,"Was a commander (old SV 2/4, chaos 1). Stats are suggestions."
+hero_tauros,hero,Tauros,yes,5,,3,1,permanent,,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,,,moved,Was a commander (old SV 4/4). Stats are suggestions.
+hero_ho_oh,hero,Ho-Oh,yes,7,,4,2,permanent,,9,Defeat: ping 2 to every villain at this location.,,"Rainbow wings, short temper",new,"New legendary hero. Stats are suggestions, in line with the old ruins legendaries."
+hero_lugia,hero,Lugia,yes,9,2,2,2,permanent,,9,Passive: takes 1 less damage from each villain attack.,,"Guardian of the sea, with a bad attitude",new,"New legendary hero. Stats are suggestions, in line with the old ruins legendaries."
+hero_articuno,hero,Articuno,yes,8,,1,2,permanent,,7,Defend: the attacker has -1 power this turn.,,,optional,In the pool since 2026-12-14 (owner).
+hero_mew,hero,Mew,yes,10,3,0,2,permanent,,10,Attack: gain 1 attack.,,,optional,"Legendary hero (owner, 2026-12-14): attack 0, Shield 3; its attack grows each time it attacks."
+hero_mewtwo,hero,Mewtwo,yes,9,,4,3,permanent,,8,"Attack: after attacking, return the villain with the lowest power at this location to its owner's hand.",,,optional,In the pool since 2026-12-14 (owner).
+hero_moltres,hero,Moltres,yes,6,,2,2,permanent,,7,"Defend: if the attacker is a rogue, it loses 1 life.",,,optional,In the pool since 2026-12-14 (owner).
+hero_zapdos,hero,Zapdos,yes,7,,3,2,permanent,,7,Attack: ping 1 to every villain at adjacent locations.,,,optional,In the pool since 2026-12-14 (owner).
+civilian_caterpie,civilian,Caterpie,yes,2,,,0,permanent,,1,,,She Be a Bug-A-Boo,swapped,Replaces Baby Caterpie. HP 2 is a suggestion. Old chaos was 1 for every civilian; the spec says most give none.
+civilian_grimer,civilian,Grimer,yes,3,,,0,permanent,,1,,,He Make-A Da Mucky,swapped,Replaces Baby Grimer. HP 3 is a suggestion.
+civilian_oddish,civilian,Oddish,yes,2,,,0,permanent,,1,,,She Make-A Da Vine,swapped,Replaces Baby Oddish. HP 2 is a suggestion.
+civilian_clefairy,civilian,Clefairy,yes,3,,,1,temporary,,1,Defeat: grant 1 temporary personal chaos.,,Faiiiry... Clefaiiiry,kept,"Gives temporary chaos, which expires at round resolution."
+civilian_farfetchd,civilian,Farfetchd,yes,2,,,0,permanent,,1,,,It's a leak,kept,
+civilian_jigglypuff,civilian,Jigglypuff,yes,3,,,1,temporary,,1,,,"Ji-garee-ee-paaaff, Jigga-ree-ee-ee-paff",kept,Gives temporary chaos.
+civilian_jynx,civilian,Jynx,yes,4,,,0,permanent,,2,Defeat: grant 1 temporary personal chaos.,,Not racist,kept,Old flavor text may need a rewrite.
+civilian_mr_mime,civilian,Mr. Mime,yes,4,,,1,temporary,,2,Defeat: grant 1 temporary personal chaos.,,Pull my finger,kept,Gives temporary chaos.
+civilian_pidgey,civilian,Pidgey,yes,2,,,0,permanent,,1,,,No HM Fly in this game...,kept,
+civilian_porygon,civilian,Porygon,yes,3,,,1,temporary,,5,Defeat: grant 1 temporary personal chaos.,,Meet me in the games' corner,kept,Gives temporary chaos.
+civilian_snorlax,civilian,Snorlax,yes,5,,,1,permanent,,1,Defeat: grant 1 temporary personal chaos.,,Zzzzz Zzz Zzzzz,kept,"The biggest civilian, so it keeps 1 permanent chaos."
+civilian_togepi,civilian,Togepi,yes,2,,,1,temporary,,4,Defeat: grant 1 temporary personal chaos.,,Misty gon' be mad!,kept,Gives temporary chaos.
+civilian_rattata,civilian,Rattata,yes,2,,,0,permanent,,1,,,Top percentage of all Rattata,new,New civilian. HP 2 is a suggestion.
+civilian_hoothoot,civilian,Hoothoot,yes,2,,,1,temporary,,1,,,He know exactly what time it is,new,New civilian. Gives temporary chaos.
+civilian_sentret,civilian,Sentret,yes,2,,,0,permanent,,1,,,"Stand tall, Sentret",new,New civilian. HP 2 is a suggestion.
+hero_magmar,hero,Magmar,yes,5,,3,0,permanent,,1,Defend: the attacker takes 1 damage.,,,new,"New hero (owner document 2, 2026-12-15). Stats are suggestions."
+hero_granbull,hero,Granbull,yes,5,1,2,1,permanent,,1,"Defend: if the attacker is a rogue, it loses 1 life.",,,new,"New hero (owner document 2, 2026-12-15). Stats are suggestions."
+civilian_ditto,civilian,Ditto,yes,3,,,1,temporary,,3,Defeat: grant 1 temporary personal chaos.,,,new,"New civilian (owner document 2, 2026-12-15). Gives temporary chaos."
+civilian_tangela,civilian,Tangela,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_unown,civilian,Unown,yes,2,,,1,temporary,,6,Defeat: grant 1 temporary personal chaos.,,,new,"New civilian (owner document 2, 2026-12-15). Gives temporary chaos."
+civilian_girafarig,civilian,Girafarig,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_dunsparce,civilian,Dunsparce,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_qwilfish,civilian,Qwilfish,yes,2,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_shuckle,civilian,Shuckle,yes,4,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_heracross,civilian,Heracross,yes,4,,,0,permanent,,2,Defeat: grant 1 temporary personal chaos.,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_corsola,civilian,Corsola,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_delibird,civilian,Delibird,yes,2,,,1,temporary,,1,,,,new,"New civilian (owner document 2, 2026-12-15). Gives temporary chaos."
+civilian_skarmory,civilian,Skarmory,yes,4,,,0,permanent,,2,Defeat: grant 1 temporary personal chaos.,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_stantler,civilian,Stantler,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_smeargle,civilian,Smeargle,yes,2,,,1,temporary,,1,,,,new,"New civilian (owner document 2, 2026-12-15). Gives temporary chaos."
+civilian_miltank,civilian,Miltank,yes,4,,,0,permanent,,1,Defeat: grant 1 temporary personal chaos.,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_mantine,civilian,Mantine,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_sudowoodo,civilian,Sudowoodo,yes,3,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_sneasel,civilian,Sneasel,yes,2,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_aipom,civilian,Aipom,yes,2,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_yanma,civilian,Yanma,yes,2,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+civilian_murkrow,civilian,Murkrow,yes,2,,,1,temporary,,1,,,,new,"New civilian (owner document 2, 2026-12-15). Gives temporary chaos."
+civilian_misdreavus,civilian,Misdreavus,yes,2,,,1,temporary,,1,,,,new,"New civilian (owner document 2, 2026-12-15). Gives temporary chaos."
+civilian_gligar,civilian,Gligar,yes,2,,,0,permanent,,1,,,,new,"New civilian (owner document 2, 2026-12-15). HP is a suggestion."
+hero_alolan_marowak,hero,Alolan Marowak,yes,3,2,4,1,permanent,,2,Defeat: ping 1 to every villain at this location.,,,new,"New hero (owner document 2, 2026-12-15). Stats are suggestions."
+hero_alolan_persian,hero,Alolan Persian,yes,4,,3,1,permanent,,2,"Round End: ping 1 to the strongest villain at this location.",,,new,"New hero (owner document 2, 2026-12-15). Stats are suggestions."
+hero_raikou,hero,Raikou,yes,6,,3,2,permanent,,5,Passive: all other heroes deal 1 more damage.,,,new,New 2026-12-15 (owner).
+hero_suicune,hero,Suicune,yes,8,1,2,2,permanent,,5,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,,,new,New 2026-12-15 (owner).
+hero_entei,hero,Entei,yes,7,,3,2,permanent,,5,"Round End: if both players have villains at this location, deal 1 damage to every villain at this location.",,,new,New 2026-12-15 (owner). Happens before villains leave the marks.
+civilian_celebi,civilian,Celebi,yes,4,,,2,permanent,,10,Defend: the first attacker each round makes its owner draw 1 card. Defeat: grant 1 temporary personal chaos.,,,new,New 2026-12-15 (owner).

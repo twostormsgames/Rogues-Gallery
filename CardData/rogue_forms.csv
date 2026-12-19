@@ -1,0 +1,7 @@
+line_id,place,rogue_id,notes
+line_eevee,landmark,rogue_flareon,First Eevee grunt dies on a landmark (not yet a wreck).
+line_eevee,hero,rogue_umbreon,First Eevee grunt dies on a hero.
+line_eevee,wreck,rogue_jolteon,First Eevee grunt dies on a wreck.
+line_eevee,street,rogue_vaporeon,First Eevee grunt dies in its street.
+line_eevee,hand,rogue_espeon,First Eevee grunt is discarded from hand.
+line_eevee,civilian,,"Dies on a civilian: no rogue is created, the grunt is discarded, and a later Eevee grunt can still create the rogue."
