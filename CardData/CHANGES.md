@@ -151,5 +151,9 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 ## 2026-12-20 (ruling 64)
 - "Alone" = your only villain at its location. Feraligatr: +1 power only against landmarks and wrecks. Power: Venusaur 2, Meganium 3, Pikachu 4, Feraligatr 3. Keyword notes say Shield, not Armor.
 
+## 2026-12-20 (ruling 65)
+- Rarity 1 civilians: chaos_type temporary (amounts unchanged; only Snorlax actually gave permanent chaos).
+- Columns the game never read are gone: status_vs_old, marks old_text_or_flavor and notes, rogues evolution_line, old_source and notes, tokens notes, commanders old_source, notes and through_line. They remain in git history.
+
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.

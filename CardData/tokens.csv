@@ -1,4 +1,4 @@
-id,name,power,shield,ability_text,art_key,notes
-token_stinger,Stinger,1,,"Attack: after attacking, remove this card from the game.",beedrill,"Old card: power 1, ""One-time-use"". Created by Beedrill (Shiny) and Nidorina."
-token_staryu,Staryu,0,,"Attack: after attacking, return this card to your street.",staryu,"Old card: power 0, ""After I attack, return me to base"". Created in the opponent's hand by Starmie."
-token_bell,Bell,3,,,weepinbell_pixel,Old card: power 3. Created by Victreebel (Shiny). Renamed Bell 2026-12-15 (owner) with Weepinbell (Pixel) art: Bellsprout is now a grunt.
+id,name,power,shield,ability_text,art_key
+token_stinger,Stinger,1,,"Attack: after attacking, remove this card from the game.",beedrill
+token_staryu,Staryu,0,,"Attack: after attacking, return this card to your street.",staryu
+token_bell,Bell,3,,,weepinbell_pixel
