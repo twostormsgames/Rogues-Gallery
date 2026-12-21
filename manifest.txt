@@ -1,12 +1,12 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	4
-game_version	64
-message	Snorlax now gives temporary chaos
-file	27d45cf9b6e811badceb19cd2c60a7cfefc69f71811770992ec8b9eb030dff6e	23003	CardData/CHANGES.md
+version	5
+game_version	66
+message	Civilians give chaos by rarity; no chaos at half health (needs game version 66)
+file	5da50e4286ffb078c1b75336568bfc9d4d5f10176593af7d3703b295df806295	23219	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	f7baf6e91d615c0bac1030e6c9c769c9feb30e7316305cfe059302f368a3e0d2	986	CardData/commanders.csv
 file	d61ea6adcf059cffaa2bb2cd73f42c2afab372e9caf891b46f27e2bb219c0098	20418	CardData/grunts.csv
-file	4b722322f5ba31ca078de335f698840551498970aa1da31d41eb740ed50bb68b	9419	CardData/marks.csv
+file	c0b7d99388c511f2ed7094cc1ad45359588603f7f49934cd5bf5803e61aa6a64	8520	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
 file	d3821314eb33017874c4e14fb164411f12db28bb48550f34565bd7ec73bee1d4	34471	CardData/rogues.csv
 file	e0eab3a378e312ef3add9b32f960b09c1a2d164d72a5cbe08a053b95387c656c	6299	CardData/rules.csv

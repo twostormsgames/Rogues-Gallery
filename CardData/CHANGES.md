@@ -155,5 +155,8 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 - Rarity 1 civilians: chaos_type temporary (amounts unchanged; only Snorlax actually gave permanent chaos).
 - Columns the game never read are gone: status_vs_old, marks old_text_or_flavor and notes, rogues evolution_line, old_source and notes, tokens notes, commanders old_source, notes and through_line. They remain in git history.
 
+## 2026-12-20 (ruling 66)
+- marks.csv: `chaos_at_half_hp` and `chaos_type` are gone; `chaos_on_defeat` is permanent chaos, `temp_chaos_on_defeat` temporary. Civilians give chaos by rarity (docs/PROGRESS.md, 66).
+
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.

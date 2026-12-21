@@ -1,88 +1,88 @@
-id,type,name,in_pool,hp,shield,attack,chaos_on_defeat,chaos_type,chaos_at_half_hp,rarity,ability_text,short_text
-landmark_bills_house,landmark,Bill's House,yes,11,,,1,permanent,1,1,"Reaction: when an ability moves a card to this location, that card gains Shield 1 this round.",Moved here: +Shield 1
-landmark_celadon_store,landmark,Celadon Store,yes,13,,,1,permanent,1,1,"Defeat: each player discards the leftmost card in their hand, then draws 1 card.","Falls: all discard 1, draw 1"
-landmark_cerulean_cave,landmark,Cerulean Cave,yes,17,,,1,permanent,1,5,Round End: ping 1 to the villain with the lowest power at this location.,Round end: ping 1 weakest
-landmark_cycling_road,landmark,Cycling Road,yes,11,,,1,permanent,1,1,Reaction: a villain moved onto this location by an ability has +1 power this turn.,Moved here: +1 power
-landmark_garys_house,landmark,Gary's House,yes,15,,,1,permanent,1,1,"Defend: if the attacker is a rogue, raise chaos by 1.",Rogue attacks: +1 chaos
-landmark_gym,landmark,Gym,yes,20,,,1,permanent,1,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,Heroes nearby: +1 damage
-landmark_indigo_plateau,landmark,Indigo Plateau,yes,22,,,1,permanent,1,4,Passive: villains at this location with power 3 or more have +1 power.,Power 3+: +1 power
-landmark_lavender_tower,landmark,Lavender Tower,yes,15,,,1,permanent,1,2,"Reaction: when a villain is defeated at this location, raise chaos by 1.",Defeats here: +1 chaos
-landmark_moms_house,landmark,Mom's House,yes,11,,,1,permanent,1,1,Passive: takes 1 less damage from every source.,1 less damage from all
-landmark_mt_moon,landmark,Mt Moon,yes,16,,,1,permanent,1,1,Passive: Reveal abilities do not trigger for villains at this location.,No Reveal abilities here
-landmark_oaks_lab,landmark,Oak's Lab,yes,12,,,1,permanent,1,1,Passive: abilities that draw cards draw 1 more card.,Every draw: +1 card
-landmark_pokecenter,landmark,Pokecenter,yes,14,,,1,permanent,1,1,Round End: heal 1 on every villain at this location.,Round end: heal 1 all here
-landmark_pokemart,landmark,Pokemart,yes,12,,,1,permanent,1,1,Defend: the first attacker each round makes its owner draw 1 card.,First attacker draws 1
-landmark_pokemon_mansion,landmark,Pokemon Mansion,yes,25,,,1,permanent,1,2,Passive: villains with Reveals first deal +1 damage to this landmark.,Reveals first: +1 damage
-landmark_power_plant,landmark,Power Plant,yes,18,,,1,permanent,1,3,Reaction: each villain that reveals at this location takes 1 damage.,Reveal here: take 1 damage
-landmark_safari_zone,landmark,Safari Zone,yes,15,,,1,permanent,1,1,Passive: takes 1 less damage from each villain attack.,1 less damage per attack
-landmark_seafoam_islands,landmark,Seafoam Islands,yes,13,,,1,permanent,1,3,Defend: the attacker has -1 power this turn.,Attackers: -1 power
-landmark_silph_co,landmark,Silph Co,yes,20,,,1,permanent,1,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,Adjacent: 1 less damage
-landmark_ss_anne,landmark,SS Anne,yes,14,,,1,permanent,1,1,Passive: Reveals first and Reveals last do nothing for villains attacking this location.,No Reveals first/last here
-landmark_victory_road,landmark,Victory Road,yes,18,,,1,permanent,1,3,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",Power 1-2 attackers take 1
-hero_aerodactyl,hero,Aerodactyl,yes,5,,2,1,permanent,,1,"Defeat: push all villains away, if possible.",
-hero_alolan_marowak,hero,Alolan Marowak,yes,3,2,4,1,permanent,,2,Defeat: ping 1 to every villain at this location.,
-hero_alolan_persian,hero,Alolan Persian,yes,4,,3,1,permanent,,2,Round End: ping 1 to the strongest villain at this location.,
-hero_articuno,hero,Articuno,yes,8,,1,2,permanent,,7,Defend: the attacker has -1 power this turn.,
-hero_dragonite,hero,Dragonite,yes,8,1,2,2,permanent,,6,Passive: takes 1 less damage from each villain attack.,
-hero_electabuzz,hero,Electabuzz,yes,5,,3,0,permanent,,1,Reaction: each villain that reveals at this location takes 1 damage.,
-hero_entei,hero,Entei,yes,7,,3,2,permanent,,5,"Round End: if both players have villains at this location, deal 1 damage to every villain at this location.",
-hero_granbull,hero,Granbull,yes,5,1,2,1,permanent,,1,"Defend: if the attacker is a rogue, it loses 1 life.",
-hero_hitmonchan,hero,Hitmonchan,yes,6,1,1,1,permanent,,1,Attack: ping 1 to the strongest villain at this location.,
-hero_hitmonlee,hero,Hitmonlee,yes,3,,3,1,permanent,,1,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",
-hero_ho_oh,hero,Ho-Oh,yes,7,,4,2,permanent,,9,Defeat: ping 2 to every villain at this location.,
-hero_kabutops,hero,Kabutops,yes,4,,3,1,permanent,,1,"Defend: if the attacker's power is 1 or less, it takes 1 damage.",
-hero_kangaskhan,hero,Kangaskhan,yes,6,2,2,1,permanent,,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,
-hero_lapras,hero,Lapras,yes,7,1,1,1,permanent,,1,Passive: takes 1 less damage from each villain attack.,
-hero_lickitung,hero,Lickitung,yes,5,,2,0,permanent,,1,Defeat: ping 1 to every villain at this location.,
-hero_lugia,hero,Lugia,yes,9,2,2,2,permanent,,9,Passive: takes 1 less damage from each villain attack.,
-hero_machamp,hero,Machamp,yes,7,1,2,1,permanent,,1,Attack: ping 1 to the strongest villain at this location.,
-hero_magmar,hero,Magmar,yes,5,,3,0,permanent,,1,Defend: the attacker takes 1 damage.,
-hero_mew,hero,Mew,yes,10,3,0,2,permanent,,10,Attack: gain 1 attack.,
-hero_mewtwo,hero,Mewtwo,yes,9,,4,3,permanent,,8,"Attack: after attacking, return the villain with the lowest power at this location to its owner's hand.",
-hero_moltres,hero,Moltres,yes,6,,2,2,permanent,,7,"Defend: if the attacker is a rogue, it loses 1 life.",
-hero_omastar,hero,Omastar,yes,4,2,2,1,permanent,,1,Defend: the attacker takes 1 damage.,
-hero_pinsir,hero,Pinsir,yes,5,,2,1,permanent,,1,Attack: ping 1 to the strongest villain at this location.,
-hero_poliwrath,hero,Poliwrath,yes,4,2,2,1,permanent,,1,"Defeat: push all villains away, if possible.",
-hero_primeape,hero,Primeape,yes,5,,4,1,permanent,,1,Attack: ping 1 to the weakest villain at this location.,
-hero_raikou,hero,Raikou,yes,6,,3,2,permanent,,5,Passive: all other heroes deal 1 more damage.,
-hero_suicune,hero,Suicune,yes,8,1,2,2,permanent,,5,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,
-hero_tauros,hero,Tauros,yes,5,,3,1,permanent,,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,
-hero_zapdos,hero,Zapdos,yes,7,,3,2,permanent,,7,Attack: ping 1 to every villain at adjacent locations.,
-civilian_aipom,civilian,Aipom,yes,2,,,0,temporary,,1,,
-civilian_caterpie,civilian,Caterpie,yes,2,,,0,temporary,,1,,
-civilian_celebi,civilian,Celebi,yes,4,,,2,permanent,,10,Defend: the first attacker each round makes its owner draw 1 card. Defeat: grant 1 temporary personal chaos.,
-civilian_clefairy,civilian,Clefairy,yes,3,,,1,temporary,,1,Defeat: grant 1 temporary personal chaos.,
-civilian_corsola,civilian,Corsola,yes,3,,,0,temporary,,1,,
-civilian_delibird,civilian,Delibird,yes,2,,,1,temporary,,1,,
-civilian_ditto,civilian,Ditto,yes,3,,,1,temporary,,3,Defeat: grant 1 temporary personal chaos.,
-civilian_dunsparce,civilian,Dunsparce,yes,3,,,0,temporary,,1,,
-civilian_farfetchd,civilian,Farfetchd,yes,2,,,0,temporary,,1,,
-civilian_girafarig,civilian,Girafarig,yes,3,,,0,temporary,,1,,
-civilian_gligar,civilian,Gligar,yes,2,,,0,temporary,,1,,
-civilian_grimer,civilian,Grimer,yes,3,,,0,temporary,,1,,
-civilian_heracross,civilian,Heracross,yes,4,,,0,permanent,,2,Defeat: grant 1 temporary personal chaos.,
-civilian_hoothoot,civilian,Hoothoot,yes,2,,,1,temporary,,1,,
-civilian_jigglypuff,civilian,Jigglypuff,yes,3,,,1,temporary,,1,,
-civilian_jynx,civilian,Jynx,yes,4,,,0,permanent,,2,Defeat: grant 1 temporary personal chaos.,
-civilian_mantine,civilian,Mantine,yes,3,,,0,temporary,,1,,
-civilian_miltank,civilian,Miltank,yes,4,,,0,temporary,,1,Defeat: grant 1 temporary personal chaos.,
-civilian_misdreavus,civilian,Misdreavus,yes,2,,,1,temporary,,1,,
-civilian_mr_mime,civilian,Mr. Mime,yes,4,,,1,temporary,,2,Defeat: grant 1 temporary personal chaos.,
-civilian_murkrow,civilian,Murkrow,yes,2,,,1,temporary,,1,,
-civilian_oddish,civilian,Oddish,yes,2,,,0,temporary,,1,,
-civilian_pidgey,civilian,Pidgey,yes,2,,,0,temporary,,1,,
-civilian_porygon,civilian,Porygon,yes,3,,,1,temporary,,5,Defeat: grant 1 temporary personal chaos.,
-civilian_qwilfish,civilian,Qwilfish,yes,2,,,0,temporary,,1,,
-civilian_rattata,civilian,Rattata,yes,2,,,0,temporary,,1,,
-civilian_sentret,civilian,Sentret,yes,2,,,0,temporary,,1,,
-civilian_shuckle,civilian,Shuckle,yes,4,,,0,temporary,,1,,
-civilian_skarmory,civilian,Skarmory,yes,4,,,0,permanent,,2,Defeat: grant 1 temporary personal chaos.,
-civilian_smeargle,civilian,Smeargle,yes,2,,,1,temporary,,1,,
-civilian_sneasel,civilian,Sneasel,yes,2,,,0,temporary,,1,,
-civilian_snorlax,civilian,Snorlax,yes,5,,,1,temporary,,1,Defeat: grant 1 temporary personal chaos.,
-civilian_stantler,civilian,Stantler,yes,3,,,0,temporary,,1,,
-civilian_sudowoodo,civilian,Sudowoodo,yes,3,,,0,temporary,,1,,
-civilian_tangela,civilian,Tangela,yes,3,,,0,temporary,,1,,
-civilian_togepi,civilian,Togepi,yes,2,,,1,temporary,,4,Defeat: grant 1 temporary personal chaos.,
-civilian_unown,civilian,Unown,yes,2,,,1,temporary,,6,Defeat: grant 1 temporary personal chaos.,
-civilian_yanma,civilian,Yanma,yes,2,,,0,temporary,,1,,
+id,type,name,in_pool,hp,shield,attack,chaos_on_defeat,temp_chaos_on_defeat,rarity,ability_text,short_text
+landmark_bills_house,landmark,Bill's House,yes,11,,,1,,1,"Reaction: when an ability moves a card to this location, that card gains Shield 1 this round.",Moved here: +Shield 1
+landmark_celadon_store,landmark,Celadon Store,yes,13,,,1,,1,"Defeat: each player discards the leftmost card in their hand, then draws 1 card.","Falls: all discard 1, draw 1"
+landmark_cerulean_cave,landmark,Cerulean Cave,yes,17,,,1,,5,Round End: ping 1 to the villain with the lowest power at this location.,Round end: ping 1 weakest
+landmark_cycling_road,landmark,Cycling Road,yes,11,,,1,,1,Reaction: a villain moved onto this location by an ability has +1 power this turn.,Moved here: +1 power
+landmark_garys_house,landmark,Gary's House,yes,15,,,1,,1,"Defend: if the attacker is a rogue, raise chaos by 1.",Rogue attacks: +1 chaos
+landmark_gym,landmark,Gym,yes,20,,,1,,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,Heroes nearby: +1 damage
+landmark_indigo_plateau,landmark,Indigo Plateau,yes,22,,,1,,4,Passive: villains at this location with power 3 or more have +1 power.,Power 3+: +1 power
+landmark_lavender_tower,landmark,Lavender Tower,yes,15,,,1,,2,"Reaction: when a villain is defeated at this location, raise chaos by 1.",Defeats here: +1 chaos
+landmark_moms_house,landmark,Mom's House,yes,11,,,1,,1,Passive: takes 1 less damage from every source.,1 less damage from all
+landmark_mt_moon,landmark,Mt Moon,yes,16,,,1,,1,Passive: Reveal abilities do not trigger for villains at this location.,No Reveal abilities here
+landmark_oaks_lab,landmark,Oak's Lab,yes,12,,,1,,1,Passive: abilities that draw cards draw 1 more card.,Every draw: +1 card
+landmark_pokecenter,landmark,Pokecenter,yes,14,,,1,,1,Round End: heal 1 on every villain at this location.,Round end: heal 1 all here
+landmark_pokemart,landmark,Pokemart,yes,12,,,1,,1,Defend: the first attacker each round makes its owner draw 1 card.,First attacker draws 1
+landmark_pokemon_mansion,landmark,Pokemon Mansion,yes,25,,,1,,2,Passive: villains with Reveals first deal +1 damage to this landmark.,Reveals first: +1 damage
+landmark_power_plant,landmark,Power Plant,yes,18,,,1,,3,Reaction: each villain that reveals at this location takes 1 damage.,Reveal here: take 1 damage
+landmark_safari_zone,landmark,Safari Zone,yes,15,,,1,,1,Passive: takes 1 less damage from each villain attack.,1 less damage per attack
+landmark_seafoam_islands,landmark,Seafoam Islands,yes,13,,,1,,3,Defend: the attacker has -1 power this turn.,Attackers: -1 power
+landmark_silph_co,landmark,Silph Co,yes,20,,,1,,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,Adjacent: 1 less damage
+landmark_ss_anne,landmark,SS Anne,yes,14,,,1,,1,Passive: Reveals first and Reveals last do nothing for villains attacking this location.,No Reveals first/last here
+landmark_victory_road,landmark,Victory Road,yes,18,,,1,,3,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",Power 1-2 attackers take 1
+hero_aerodactyl,hero,Aerodactyl,yes,5,,2,1,,1,"Defeat: push all villains away, if possible.",
+hero_alolan_marowak,hero,Alolan Marowak,yes,3,2,4,1,,2,Defeat: ping 1 to every villain at this location.,
+hero_alolan_persian,hero,Alolan Persian,yes,4,,3,1,,2,Round End: ping 1 to the strongest villain at this location.,
+hero_articuno,hero,Articuno,yes,8,,1,2,,7,Defend: the attacker has -1 power this turn.,
+hero_dragonite,hero,Dragonite,yes,8,1,2,2,,6,Passive: takes 1 less damage from each villain attack.,
+hero_electabuzz,hero,Electabuzz,yes,5,,3,,,1,Reaction: each villain that reveals at this location takes 1 damage.,
+hero_entei,hero,Entei,yes,7,,3,2,,5,"Round End: if both players have villains at this location, deal 1 damage to every villain at this location.",
+hero_granbull,hero,Granbull,yes,5,1,2,1,,1,"Defend: if the attacker is a rogue, it loses 1 life.",
+hero_hitmonchan,hero,Hitmonchan,yes,6,1,1,1,,1,Attack: ping 1 to the strongest villain at this location.,
+hero_hitmonlee,hero,Hitmonlee,yes,3,,3,1,,1,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",
+hero_ho_oh,hero,Ho-Oh,yes,7,,4,2,,9,Defeat: ping 2 to every villain at this location.,
+hero_kabutops,hero,Kabutops,yes,4,,3,1,,1,"Defend: if the attacker's power is 1 or less, it takes 1 damage.",
+hero_kangaskhan,hero,Kangaskhan,yes,6,2,2,1,,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,
+hero_lapras,hero,Lapras,yes,7,1,1,1,,1,Passive: takes 1 less damage from each villain attack.,
+hero_lickitung,hero,Lickitung,yes,5,,2,,,1,Defeat: ping 1 to every villain at this location.,
+hero_lugia,hero,Lugia,yes,9,2,2,2,,9,Passive: takes 1 less damage from each villain attack.,
+hero_machamp,hero,Machamp,yes,7,1,2,1,,1,Attack: ping 1 to the strongest villain at this location.,
+hero_magmar,hero,Magmar,yes,5,,3,,,1,Defend: the attacker takes 1 damage.,
+hero_mew,hero,Mew,yes,10,3,0,2,,10,Attack: gain 1 attack.,
+hero_mewtwo,hero,Mewtwo,yes,9,,4,3,,8,"Attack: after attacking, return the villain with the lowest power at this location to its owner's hand.",
+hero_moltres,hero,Moltres,yes,6,,2,2,,7,"Defend: if the attacker is a rogue, it loses 1 life.",
+hero_omastar,hero,Omastar,yes,4,2,2,1,,1,Defend: the attacker takes 1 damage.,
+hero_pinsir,hero,Pinsir,yes,5,,2,1,,1,Attack: ping 1 to the strongest villain at this location.,
+hero_poliwrath,hero,Poliwrath,yes,4,2,2,1,,1,"Defeat: push all villains away, if possible.",
+hero_primeape,hero,Primeape,yes,5,,4,1,,1,Attack: ping 1 to the weakest villain at this location.,
+hero_raikou,hero,Raikou,yes,6,,3,2,,5,Passive: all other heroes deal 1 more damage.,
+hero_suicune,hero,Suicune,yes,8,1,2,2,,5,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,
+hero_tauros,hero,Tauros,yes,5,,3,1,,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,
+hero_zapdos,hero,Zapdos,yes,7,,3,2,,7,Attack: ping 1 to every villain at adjacent locations.,
+civilian_aipom,civilian,Aipom,yes,2,,,,1,1,,
+civilian_caterpie,civilian,Caterpie,yes,2,,,,1,1,,
+civilian_celebi,civilian,Celebi,yes,4,,,2,,10,Defend: the first attacker each round makes its owner draw 1 card. Defeat: grant 1 temporary personal chaos.,
+civilian_clefairy,civilian,Clefairy,yes,3,,,,1,1,Defeat: grant 1 temporary personal chaos.,
+civilian_corsola,civilian,Corsola,yes,3,,,,1,1,,
+civilian_delibird,civilian,Delibird,yes,2,,,,1,1,,
+civilian_ditto,civilian,Ditto,yes,3,,,,1,3,Defeat: grant 1 temporary personal chaos.,
+civilian_dunsparce,civilian,Dunsparce,yes,3,,,,1,1,,
+civilian_farfetchd,civilian,Farfetchd,yes,2,,,,1,1,,
+civilian_girafarig,civilian,Girafarig,yes,3,,,,1,1,,
+civilian_gligar,civilian,Gligar,yes,2,,,,1,1,,
+civilian_grimer,civilian,Grimer,yes,3,,,,1,1,,
+civilian_heracross,civilian,Heracross,yes,4,,,1,,2,Defeat: grant 1 temporary personal chaos.,
+civilian_hoothoot,civilian,Hoothoot,yes,2,,,,1,1,,
+civilian_jigglypuff,civilian,Jigglypuff,yes,3,,,,1,1,,
+civilian_jynx,civilian,Jynx,yes,4,,,,1,2,Defeat: grant 1 temporary personal chaos.,
+civilian_mantine,civilian,Mantine,yes,3,,,,1,1,,
+civilian_miltank,civilian,Miltank,yes,4,,,,1,1,Defeat: grant 1 temporary personal chaos.,
+civilian_misdreavus,civilian,Misdreavus,yes,2,,,,1,1,,
+civilian_mr_mime,civilian,Mr. Mime,yes,4,,,,1,2,Defeat: grant 1 temporary personal chaos.,
+civilian_murkrow,civilian,Murkrow,yes,2,,,,1,1,,
+civilian_oddish,civilian,Oddish,yes,2,,,,1,1,,
+civilian_pidgey,civilian,Pidgey,yes,2,,,,1,1,,
+civilian_porygon,civilian,Porygon,yes,3,,,1,,5,Defeat: grant 1 temporary personal chaos.,
+civilian_qwilfish,civilian,Qwilfish,yes,2,,,,1,1,,
+civilian_rattata,civilian,Rattata,yes,2,,,,1,1,,
+civilian_sentret,civilian,Sentret,yes,2,,,,1,1,,
+civilian_shuckle,civilian,Shuckle,yes,4,,,,1,1,,
+civilian_skarmory,civilian,Skarmory,yes,4,,,1,,2,Defeat: grant 1 temporary personal chaos.,
+civilian_smeargle,civilian,Smeargle,yes,2,,,,1,1,,
+civilian_sneasel,civilian,Sneasel,yes,2,,,,1,1,,
+civilian_snorlax,civilian,Snorlax,yes,5,,,,1,1,Defeat: grant 1 temporary personal chaos.,
+civilian_stantler,civilian,Stantler,yes,3,,,,1,1,,
+civilian_sudowoodo,civilian,Sudowoodo,yes,3,,,,1,1,,
+civilian_tangela,civilian,Tangela,yes,3,,,,1,1,,
+civilian_togepi,civilian,Togepi,yes,2,,,,2,4,Defeat: grant 1 temporary personal chaos.,
+civilian_unown,civilian,Unown,yes,2,,,1,1,6,Defeat: grant 1 temporary personal chaos.,
+civilian_yanma,civilian,Yanma,yes,2,,,,1,1,,
