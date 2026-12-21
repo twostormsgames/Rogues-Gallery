@@ -170,3 +170,6 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 - `marks.csv`: chaos back to the first values of ruling 72: heroes 2 to 5, landmarks 3 to 7 by health. Tauros reads "other heroes at this location and the locations next to it deal 1 more damage".
 - `grunts.csv`: Natu ends with "; it attacks".
 - `rules.csv`: opening_hand 3, draw_per_round 2, wrecks_to_win 3, landmark_ramp_x10 13, pass_gives_final_turn 2.
+
+## 2026-12-21 (ruling 74)
+- `rules.csv`: pass_gives_final_turn 2 -> 0 (a pass ends the round after that turn, as before ruling 73); new `priority_swap` 1 and `mulligan` 1; the notes of the wreck rules speak of turf.

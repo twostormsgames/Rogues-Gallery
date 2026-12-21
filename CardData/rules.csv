@@ -4,7 +4,7 @@ grunts_unique,1,Grunts a unique rogue brings
 grunts_rare,2,Grunts a rare rogue brings
 grunts_common,3,Grunts a common rogue brings
 opening_hand,3,Cards drawn at setup
-extra_card_second_player,1,Extra card for the player without priority on round 1 turn 1
+extra_card_second_player,1,Extra card for the player without priority at the start of the game
 hand_cap,7,Largest hand. Draws stop at this size.
 draw_per_round,2,Cards each player draws at round resolution
 street_slots,7,Villains a street can hold
@@ -15,7 +15,7 @@ mark_deck_heroes,9,Heroes drawn at random from the pool into the mark deck
 mark_deck_civilians,13,Civilians drawn at random from the pool into the mark deck
 new_marks_per_round,1,Marks entering at round resolution
 wrecks_to_check,3,Wrecked landmarks before the win check starts
-wrecks_to_win,3,Wrecks a player must control (and more than the opponent)
+wrecks_to_win,3,Wrecks a player must hold as their turf (and more than the opponent)
 villains_per_action,2,Villains that may attack one mark or wreck in one action
 cap_per_player_per_mark,2,Villains one player may have on one mark or wreck
 turn_timer_seconds,60,Optional online turn timer (0 = off)
@@ -27,7 +27,9 @@ landmark_row_deck_heroes,7,Landmark row: heroes in the mark deck
 landmark_row_deck_civilians,13,Landmark row: civilians in the mark deck
 defeated_stay_until_round_end,0,Ruling 54 (owner 2026-12-16): 0 = a defeated villain leaves at once (its Defeat ability and rogue happen at its death) and a small X marks where it fell for the rest of the round. 1 = old test: it lies where it fell until round resolution
 only_landmarks_hold_villains,2,Owner rulings 25 and 37 (2026-12-14): at round resolution villains go back to their streets unless something holds them. 2 = only a wreck holds them (villains at a landmark go back too). 1 = a landmark or wreck holds them. 0 = they all stay and strike again next round. A wreck holds them only with villains_stay_at_wrecks 1
-pass_gives_final_turn,2,Ruling 73 (2026-12-21): 2 = a player who passes is out for the round and the other plays on until they pass too. 0 = a pass by either player ends the round once that turn has resolved (ruling 30). 1 = the other player gets one final turn. 3 = a pass only skips the turn; the round ends when both pass together
+pass_gives_final_turn,0,Owner ruling 30 (2026-12-14; again since ruling 74): 0 = a pass by either player ends the round once that turn has resolved. 1 = the other player gets one final turn alone
+priority_swap,1,Ruling 74 (Settings > Playtest overrides): 1 = priority changes hands every turn. 0 = classic: most villains in street then most power there then it changes hands
+mulligan,1,Ruling 74: 1 = before round 1 both players may replace any of their starting cards; who replaces fewer gets priority (random if the same). 0 = no; priority is random
 bounce_when_mark_falls,0,Owner ruling 33 (2026-12-14): 0 = a face-down villain whose hero or civilian fell before it revealed still reveals and finishes its attack (no damage; Reveal and Attack abilities trigger) and stays until round resolution. 1 = it goes back to its hand
 opening_heroes,1,Owner ruling 35 (2026-12-14): landmark row: the opening marks (slots 1 3 5) are this many heroes and the rest civilians. -1 = the top of the mark deck whatever it is
 mark_flow,1,Landmark row (owner test 2026-12-14; cycling is the default from 2026-12-15; Settings > Playtest on each PC overrides this for games started or hosted there). 0 = pushed: heroes and civilians move only when a new mark pushes them and a landmark drawn brings the next hero or civilian too. 1 = cycling: every round every hero and civilian moves forward one slot and the top mark card enters; a landmark drawn is placed alone
@@ -38,7 +40,7 @@ landmark_ramp_x10,13,Ruling 54; 13 since 2026-12-21 (Settings > Playtest overrid
 landmark_skips_mark,0,Ruling 54 (Settings > Playtest overrides): 1 = in a round a landmark arrives no new mark enters. 0 = a mark still enters
 empty_locations_open,1,Ruling 54 (Settings > Playtest overrides): 1 = villains may be sent to an empty location; they reveal there and stay without attacking. 0 = only to a location with a mark or landmark
 hero_intervention,0,Ruling 54 (Settings > Playtest overrides): which unengaged adjacent heroes intervene when a location without a hero is attacked. 0 = all. 1 = the one with the most attack. 2 = the one with the most health (ties: both)
-wrecks_give_personal_chaos,1,Ruling 55 (Settings > Playtest overrides): 1 = at round end each player gets +1 temporary chaos for the next round for each wreck they control. 0 = off
+wrecks_give_personal_chaos,1,Ruling 55 and 74 (Settings > Playtest overrides): 1 = every round each player gets +1 temporary chaos for each wreck that is their turf. 0 = off
 villains_stay_at_wrecks,0,Ruling 55 (Settings > Playtest overrides): 1 = the ruling 54 wreck rules (villains stay at a wreck over the round; a wreck may be attacked once a round even with your villains there; a full wreck swaps a side). 0 = villains at a wreck go home at round end like anywhere else and a wreck has the same attack limits as any location
 delayed_reveal_at_wrecks,0,Ruling 55 (Settings > Playtest overrides; only with villains_stay_at_wrecks 0; default 0 since 2026-12-18): 1 = face-down villains at a wreck reveal in the round-end wreck phase (Reveals first then normal then Reveals last) and then strike it. 0 = they reveal at the normal time
 reveals_first_before_street,1,Ruling 55 (Settings > Playtest overrides): 1 = Reveals first cards reveal and attack before street attacks and rival attacks. 0 = after them

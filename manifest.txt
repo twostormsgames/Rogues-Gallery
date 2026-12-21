@@ -1,16 +1,16 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	11
-game_version	72
+version	12
+game_version	73
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.72: play on after a pass, new defaults, more chaos
-file	d56f4361f4f67d6f2f5f00e9f8a7d9b36bafdcfb0e110e41158dd7ff5c9e5fae	24352	CardData/CHANGES.md
+message	Version 0.73: turf, swapping priority and starting hands
+file	de02a64005dd03f1368abb49d5ef1c806bdc24464efd0c4e72349669da664024	24572	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	d56789c5639785b8603c95b0ce5a7f53b9e597936219b05d5adc45f2df01cf3c	989	CardData/commanders.csv
 file	2d68f02a56156c9b50965de6f087d5dc2a16ec737b3725e555cbdd285e562980	21049	CardData/grunts.csv
 file	73ca0399d1c7837a8dc42dce38c4cde049615633c6f981c0d300119dad0e0a6e	8145	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
 file	9077f1b92605a341a59722503015738be296e8ec88fd39a916d8b00864e54796	34855	CardData/rogues.csv
-file	74284ed32c33b246ab6020c4ce28a9d2f502549d4c4a092d00987d642afeda05	6441	CardData/rules.csv
+file	1d473d21f81281539ee6b7c2310e76728018df010e9e4f3f913b3f596675d724	6670	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
 file	b87706cf3be5cabc73331f65a979821b63544069b114dbfd5436dd348c2f14e7	4968	card-art/locations/celadon_store.png
