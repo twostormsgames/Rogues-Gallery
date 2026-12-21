@@ -1,7 +1,8 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	5
-game_version	66
-message	Civilians give chaos by rarity; no chaos at half health (needs game version 66)
+version	6
+game_version	67
+download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
+message	Version 0.67: your commander now goes straight to a location
 file	5da50e4286ffb078c1b75336568bfc9d4d5f10176593af7d3703b295df806295	23219	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	f7baf6e91d615c0bac1030e6c9c769c9feb30e7316305cfe059302f368a3e0d2	986	CardData/commanders.csv
