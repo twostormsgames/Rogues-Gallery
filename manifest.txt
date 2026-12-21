@@ -1,8 +1,8 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	7
-game_version	68
+version	8
+game_version	69
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.68: the game now updates itself
+message	Version 0.69: full card screens for graveyard, discard, deck and rogues
 file	5da50e4286ffb078c1b75336568bfc9d4d5f10176593af7d3703b295df806295	23219	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	d56789c5639785b8603c95b0ce5a7f53b9e597936219b05d5adc45f2df01cf3c	989	CardData/commanders.csv
