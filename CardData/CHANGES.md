@@ -144,5 +144,9 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 ## 2026-12-18 (ruling 62)
 - A hero's `Attack:` now happens before the damage, like a villain's (owner). Mewtwo reads "Attack: after attacking, return the villain with the lowest power at this location to its owner's hand." so it still acts after its hit: before the hit it sent every attacker home before it could strike, and games never ended.
 
+## 2026-12-21 (ruling 63)
+- Every grunt, rogue and commander: stats and abilities from the owner's rebalance spreadsheet; "mark" corrected to "location" where a place is meant. Marks unchanged.
+- Row order: rogues by rarity then name, grunts following their rogues, marks by landmark / hero / civilian then name. The order does not affect play.
+
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.
