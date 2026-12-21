@@ -158,5 +158,10 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 ## 2026-12-20 (ruling 66)
 - marks.csv: `chaos_at_half_hp` and `chaos_type` are gone; `chaos_on_defeat` is permanent chaos, `temp_chaos_on_defeat` temporary. Civilians give chaos by rarity (docs/PROGRESS.md, 66).
 
+## 2026-12-21 (ruling 72)
+- All card files: "Attack: before attacking, ..." is now "Before Attacking: ...", "Attack: after attacking, ..." is "After Attacking: ..."; Defend abilities that must work before the hit are "Before Defending: ..." (Articuno, Seafoam Islands, Alolan Geodude (Pixel), Rhyhorn (Pixel), Squirtle (Pixel), Ledian). "Personal chaos" is "temporary chaos" everywhere.
+- grunts.csv: Totodile (Pixel) no shield; Charmander (Pixel) "After Attacking: Return me to my street if I'm alone."
+- marks.csv: heroes give 1 to 4 chaos, landmarks 2 to 5 by HP (Pokemon Mansion 5), part of it temporary. Civilians give what they gave; the 12 with "Defeat: grant 1 temporary personal chaos" have it in `temp_chaos_on_defeat` instead.
+
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.

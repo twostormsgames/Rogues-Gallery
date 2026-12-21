@@ -1,4 +1,4 @@
 id,name,power,shield,ability_text,art_key
-token_stinger,Stinger,1,,"Attack: after attacking, remove this card from the game.",beedrill
-token_staryu,Staryu,0,,"Attack: after attacking, return this card to your street.",staryu
+token_stinger,Stinger,1,,After Attacking: Remove this card from the game.,beedrill
+token_staryu,Staryu,0,,After Attacking: Return this card to your street.,staryu
 token_bell,Bell,3,,,weepinbell_pixel
