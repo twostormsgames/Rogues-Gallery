@@ -1,6 +1,6 @@
 id,name,line_id,power,shield,ability_text,ability_keywords
 grunt_alolan_graveler_1,Alolan Geodude,line_alolan_graveler,2,2,,
-grunt_alolan_graveler_2,Alolan Geodude (Pixel),line_alolan_graveler,3,,Before Defending: +1 power this round if alone.,
+grunt_alolan_graveler_2,Alolan Geodude (Pixel),line_alolan_graveler,3,,Before Defending: +2 power this round if alone.,
 grunt_alolan_graveler_3,Alolan Geodude (Shiny Pixel),line_alolan_graveler,2,,Defeat: Raise chaos by 1 and ping 1 to the closest enemy villain.,Ping 1
 grunt_bayleef_1,Chikorita,line_bayleef,3,,Reveal: Heal 1 on the most damaged ally at this location.,
 grunt_bayleef_2,Chikorita (Pixel),line_bayleef,2,2,Reveal: Give Shield 1 to my ally at this location this round.,Shield 1
@@ -33,8 +33,8 @@ grunt_kakuna_1,Weedle,line_kakuna,1,,Reveals first. Before Attacking: Ping 1 to 
 grunt_kakuna_2,Weedle (Pixel),line_kakuna,3,,Defeat: Create a Stinger token (power 1) in your street.,
 grunt_kakuna_3,Weedle (Shiny Pixel),line_kakuna,3,,Reveals first.,Reveals first
 grunt_magneton_1,Magnemite,line_magneton,1,1,Reveal: +3 power this round.,
-grunt_magneton_2,Magnemite (Pixel),line_magneton,3,,Reveal: Give +1 power to my leftmost ally at this location this round.,
-grunt_magneton_3,Magnemite (Shiny Pixel),line_magneton,2,2,"Reveal: If alone, move my leftmost ally in your street to this location.",
+grunt_magneton_2,Magnemite (Pixel),line_magneton,3,,Reveal: Give +1 power to my ally at this location this round.,
+grunt_magneton_3,Magnemite (Shiny Pixel),line_magneton,1,2,"Reveal: If alone, move the leftmost grunt in your street to this location; it attacks.",
 grunt_nidorina_1,Nidoran F,line_nidorina,3,,Reveal: Create a Stinger token (power 1) in your street.,
 grunt_nidorina_2,Nidoran F (Pixel),line_nidorina,1,,Before Attacking: Ping 1 to the weakest enemy villain at this location.,Ping 1
 grunt_nidorina_3,Nidoran F (Shiny Pixel),line_nidorina,3,,"Reveal: If alone, +1 power this round.",
@@ -90,7 +90,7 @@ grunt_dodrio_2,Doduo (Pixel),line_dodrio,2,,Reveals first: Return my closest all
 grunt_donphan_1,Phanpy,line_donphan,3,,Reveals last. After Attacking: Move me to the adjacent location on its right.,Reveals last
 grunt_donphan_2,Phanpy (Pixel),line_donphan,1,1,After Attacking: Return the leftmost enemy villain at this location to its owner's street.,
 grunt_dugtrio_1,Diglett,line_dugtrio,3,,Reveal: Move me to the leftmost wreck.,
-grunt_dugtrio_2,Diglett (Pixel),line_dugtrio,2,1,Reveals first: Move me and my ally at this location to the leftmost wreck.,Reveals first
+grunt_dugtrio_2,Diglett (Pixel),line_dugtrio,2,1,Reveals last: Move me and my ally at this location to the leftmost wreck.,Reveals first
 grunt_electrode_1,Voltorb,line_electrode,2,,Reveal: Ping 3 to the closest enemy villain. After Attacking: I take 1 damage.,Ping 3
 grunt_electrode_2,Voltorb (Pixel),line_electrode,1,2,Defeat: Ping 2 to the strongest enemy villain at this location.,Ping 2
 grunt_eevee_1,Eevee,line_eevee,1,2,Reveals first. Before Attacking: +1 power this round if an enemy villain is at this location.,Reveals first
@@ -104,7 +104,7 @@ grunt_forretress_2,Pineco (Pixel),line_forretress,2,,Defeat: Ping 2 to every ene
 grunt_galarian_rapidash_1,Galarian Ponyta,line_galarian_rapidash,3,,Reveals first: Give Shield 1 to my ally at this location and gain Shield 1 this round.,Reveals first|Shield 1
 grunt_galarian_rapidash_2,Galarian Ponyta (Pixel),line_galarian_rapidash,3,1,Reveals last.,Reveals last
 grunt_golduck_1,Psyduck,line_golduck,2,,Reveal: Lower the chaos threshold of all of your villains by 1 this round.,
-grunt_golduck_2,Psyduck (Pixel),line_golduck,1,,"Reveal: Discard the leftmost card in your hand. If it was a grunt, shuffle its rogue into your deck if it wasn't created yet.",
+grunt_golduck_2,Psyduck (Pixel),line_golduck,1,,"Reveal: Discard the leftmost card in your hand. If it was a grunt, shuffle its rogue into your deck.",
 grunt_hisuian_arcanine_1,Hisuian Growlithe,line_hisuian_arcanine,2,,Before Attacking: Ping 1 to the closest enemy villain. After Attacking: I take 1 damage.,Ping 1
 grunt_hisuian_arcanine_2,Hisuian Growlithe (Pixel),line_hisuian_arcanine,3,,"Reveal: If alone, +1 power this round.",
 grunt_houndoom_1,Houndour,line_houndoom,1,,Reaction: +1 power this round each time one of your villains pings.,
@@ -113,7 +113,7 @@ grunt_hypno_1,Drowzee,line_hypno,2,,"Before Attacking: If I am on the right, dis
 grunt_hypno_2,Drowzee (Pixel),line_hypno,2,1,Reveals first: Move the leftmost enemy villain at an adjacent location to this location.,Reveals first
 grunt_kingler_1,Krabby,line_kingler,3,,Reveals last. Before Attacking: The opponent discards their weakest card.,Reveals last
 grunt_kingler_2,Krabby (Pixel),line_kingler,1,1,"Reveals last. Reaction: When the opponent discards a card, ping 1 to the strongest enemy villain at this location.",Reveals last|Ping 1
-grunt_lanturn_1,Chinchou,line_lanturn,3,,Reveals first: Move my leftmost ally in your street to this location and give it Shield 1 this round.,Reveals first|Shield 1
+grunt_lanturn_1,Chinchou,line_lanturn,3,,Reveals first: Move my leftmost ally to this location and give it Shield 1 this round.,Reveals first|Shield 1
 grunt_lanturn_2,Chinchou (Pixel),line_lanturn,1,1,Before Attacking: Move my rightmost ally to this location and give it +1 shield this round.,
 grunt_ledian_1,Ledyba,line_ledian,3,,Reveals first: Give Shield 1 to my ally at this location this round.,Reveals first|Shield 1
 grunt_ledian_2,Ledyba (Pixel),line_ledian,3,,Reveal: Gain Shield 1 and give Shield 1 to my ally at this location this round.,Shield 1
@@ -132,11 +132,11 @@ grunt_persian_2,Meowth (Pixel),line_persian,2,,Reveals last: The opponent discar
 grunt_quagsire_1,Wooper,line_quagsire,2,1,Reveal: Return the strongest enemy villain at this location to its owner's street.,
 grunt_quagsire_2,Wooper (Pixel),line_quagsire,2,,Defend: Ping 1 to the attacker.,Ping 1
 grunt_sandslash_1,Sandshrew,line_sandslash,2,1,Before Attacking: Ping 1 to the weakest enemy villain at this location.,Ping 1
-grunt_sandslash_2,Sandshrew (Pixel),line_sandslash,2,,Before Attacking: Give +1 power to my leftmost ally at this location this round.,
+grunt_sandslash_2,Sandshrew (Pixel),line_sandslash,2,,Before Attacking: Give +1 power to my ally at this location this round.,
 grunt_scizor_1,Scyther,line_scizor,1,,Reveals first. Before Attacking: +1 power this round. After Attacking: Return me to your street.,Reveals first
 grunt_scizor_2,Scyther (Pixel),line_scizor,3,,"Reveals first. Attack: If I defeat a mark, gain 1 temporary chaos.",Reveals first
 grunt_seaking_1,Goldeen,line_seaking,2,2,Defeat: Move my leftmost ally in your street to this location.,
-grunt_seaking_2,Goldeen (Pixel),line_seaking,2,1,"Reveals first. Reaction: When my ally is defeated, move my leftmost ally in your street to its location (once per turn).",Reveals first
+grunt_seaking_2,Goldeen (Pixel),line_seaking,2,1,"Reaction: When my ally is defeated, move me to your street and clear my side of this location.",
 grunt_slowbro_1,Slowpoke,line_slowbro,3,,"Reveal: Discard your weakest card, then draw 1 card.",
 grunt_slowbro_2,Slowpoke (Pixel),line_slowbro,2,,"Reaction: When you discard a card, ping 1 to the strongest enemy villain at this location (once per turn).",Ping 1
 grunt_starmie_1,Staryu,line_starmie,2,1,"Attack: If I defeat a mark, return me to your street.",
@@ -149,12 +149,12 @@ grunt_tentacruel_1,Tentacool,line_tentacruel,3,,Reveal: Move the strongest enemy
 grunt_tentacruel_2,Tentacool (Pixel),line_tentacruel,1,2,Reveals first: Move the 2 leftmost enemy villains at adjacent locations to this location.,Reveals first
 grunt_ursaring_1,Teddiursa,line_ursaring,3,,Reveals last: Ping 1 to the strongest enemy villain at this location.,Reveals last|Ping 1
 grunt_ursaring_2,Teddiursa (Pixel),line_ursaring,2,,Before Attacking: Ping 1 to the strongest enemy villain at this location.,Ping 1
-grunt_venomoth_1,Venonat,line_venomoth,3,,Reveal: Move my leftmost ally at a location to an adjacent location.,
+grunt_venomoth_1,Venonat,line_venomoth,3,,Reveal: Move the leftmost grunt in your enemy's street to this location (if possible).,
 grunt_venomoth_2,Venonat (Pixel),line_venomoth,0,3,"Reveals first: Move the 2 leftmost enemy villains at this location, each to an adjacent location.",Reveals first
 grunt_weezing_1,Koffing,line_weezing,3,1,"Reveal: If I am on the right, discard the leftmost card in your hand and raise chaos by 1.",
 grunt_weezing_2,Koffing (Pixel),line_weezing,3,,Reveal: Ping 1 to every other villain at this location.,Ping 1
-grunt_xatu_1,Natu,line_xatu,2,2,Reveal: Swap places with my leftmost ally in your street; it attacks.,
-grunt_xatu_2,Natu (Pixel),line_xatu,3,,After Attacking: Swap places with my leftmost ally at an adjacent location.,
+grunt_xatu_1,Natu,line_xatu,3,,Reveal: Swap places with my leftmost ally in your street; it attacks.,
+grunt_xatu_2,Natu (Pixel),line_xatu,1,1,After Attacking: Swap places with my leftmost ally at an adjacent location.,
 grunt_alakazam_shiny_1,Abra (Shiny),line_alakazam_shiny,2,,Before Attacking: Gain Shield 3 this round.,Shield 3
 grunt_alolan_golem_shiny_1,Alolan Geodude (Shiny),line_alolan_golem_shiny,2,1,Defeat: Raise chaos by 2.,
 grunt_ampharos_shiny_1,Mareep (Shiny),line_ampharos_shiny,1,,"Reveal: Discard the leftmost card in your hand, then draw 2 cards.",
@@ -170,7 +170,7 @@ grunt_mamoswine_shiny_1,Swinub (Shiny),line_mamoswine_shiny,3,,Reveals last. Aft
 grunt_nidoking_shiny_1,Nidoran M (Shiny),line_nidoking_shiny,1,,Before Attacking: Ping 1 to the closest enemy villain.,Ping 1
 grunt_nidoqueen_shiny_1,Nidoran F (Shiny),line_nidoqueen_shiny,4,,Reveal: Give +1 power to the weakest enemy villain at this location this round.,
 grunt_raichu_shiny_1,Pichu,line_raichu_shiny,2,,"Reveals first: Move me to the leftmost location that holds an enemy villain. If it moved more than 1 location, +2 power this round.",Reveals first
-grunt_rhyperior_shiny_1,Rhyhorn (Shiny),line_rhyperior_shiny,4,1,Round Start: Ping 1 to my leftmost ally at this location.,Ping 1
+grunt_rhyperior_shiny_1,Rhyhorn (Shiny),line_rhyperior_shiny,4,1,Round Start: Ping 1 to my leftmost ally on your street.,Ping 1
 grunt_tyranitar_shiny_1,Larvitar (Shiny),line_tyranitar_shiny,2,1,Before Attacking: +1 power this round against heroes.,
 grunt_victreebel_shiny_1,Bellsprout (Shiny),line_victreebel_shiny,1,1,Defeat: Draw 1 card.,
 grunt_wobbuffet_shiny_1,Wobbuffet (Shiny Pixel),line_wobbuffet_shiny,1,,Defend: Ping 2 to the attacker.,Ping 2

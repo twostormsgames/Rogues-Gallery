@@ -171,5 +171,9 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 - `grunts.csv`: Natu ends with "; it attacks".
 - `rules.csv`: opening_hand 3, draw_per_round 2, wrecks_to_win 3, landmark_ramp_x10 13, pass_gives_final_turn 2.
 
+## 2026-12-21 (ruling 75)
+- Owner's edits to `grunts.csv` and `rogues.csv` (Alolan Geodude (Pixel), Magnemite (Pixel), Magnemite (Shiny Pixel), Diglett (Pixel), Psyduck (Pixel), Chinchou, Sandshrew (Pixel), Goldeen (Pixel), Venonat, Natu, Natu (Pixel), Rhyhorn (Shiny), Lanturn), copied from the game's folder into this one.
+- `rules.csv`: new `all_grunts_to_rogues` 0.
+
 ## 2026-12-21 (ruling 74)
 - `rules.csv`: pass_gives_final_turn 2 -> 0 (a pass ends the round after that turn, as before ruling 73); new `priority_swap` 1 and `mulligan` 1; the notes of the wreck rules speak of turf.
