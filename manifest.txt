@@ -1,14 +1,14 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	2
-game_version	63
-message	Big rebalance: new stats and abilities for every villain
-file	af2b4e68291e440c51a9fd38feb454abb2a6cca5979f111bfc344b31abc5474f	22413	CardData/CHANGES.md
+version	3
+game_version	64
+message	Alone now means your only villain there. Feraligatr and commander power changes
+file	2441cc12ef63fb5db15a57141b69e5e4ec2a78243757b2b3a01fedec9118f359	22639	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
-file	99f78d58f07db3ec03210cdf568a357de72367d4f34a7f5220822325cf9249ae	3192	CardData/commanders.csv
-file	db053923d640a28eb32f4b662b5012e41487d5e6dddef051247f93bed4f1a34d	21315	CardData/grunts.csv
+file	329b5786feff3461026178a44c20a74dbdd58a506e15587b342c030bf671a0b3	3223	CardData/commanders.csv
+file	053b3ee42bf2676d0c1d0383726113ca1c2e98267434825629929f348e200a1d	21684	CardData/grunts.csv
 file	b5865259229e45cc699185aa9bec8a46250565b274d11654079f66e21d49f54c	15138	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	5fc7c5fd99b024c714fb9da04cdeaba5be84199906984ef44c9db6a8bd9293a3	49695	CardData/rogues.csv
+file	e0b6b901cca0f4ccf52b735d08f84e3f27fcc5e28dff4503112e308d24ff1abb	49731	CardData/rogues.csv
 file	e0eab3a378e312ef3add9b32f960b09c1a2d164d72a5cbe08a053b95387c656c	6299	CardData/rules.csv
 file	f71339c380f1953abfaff04ebf69f3691615f5dfa95b3635df7ca2ba3f762545	590	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
