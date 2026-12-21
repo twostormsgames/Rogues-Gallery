@@ -165,3 +165,8 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.
+
+## 2026-12-21 (ruling 73)
+- `marks.csv`: chaos back to the first values of ruling 72: heroes 2 to 5, landmarks 3 to 7 by health. Tauros reads "other heroes at this location and the locations next to it deal 1 more damage".
+- `grunts.csv`: Natu ends with "; it attacks".
+- `rules.csv`: opening_hand 3, draw_per_round 2, wrecks_to_win 3, landmark_ramp_x10 13, pass_gives_final_turn 2.

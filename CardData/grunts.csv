@@ -153,7 +153,7 @@ grunt_venomoth_1,Venonat,line_venomoth,3,,Reveal: Move my leftmost ally at a loc
 grunt_venomoth_2,Venonat (Pixel),line_venomoth,0,3,"Reveals first: Move the 2 leftmost enemy villains at this location, each to an adjacent location.",Reveals first
 grunt_weezing_1,Koffing,line_weezing,3,1,"Reveal: If I am on the right, discard the leftmost card in your hand and raise chaos by 1.",
 grunt_weezing_2,Koffing (Pixel),line_weezing,3,,Reveal: Ping 1 to every other villain at this location.,Ping 1
-grunt_xatu_1,Natu,line_xatu,2,2,Reveal: Swap places with my leftmost ally in your street.,
+grunt_xatu_1,Natu,line_xatu,2,2,Reveal: Swap places with my leftmost ally in your street; it attacks.,
 grunt_xatu_2,Natu (Pixel),line_xatu,3,,After Attacking: Swap places with my leftmost ally at an adjacent location.,
 grunt_alakazam_shiny_1,Abra (Shiny),line_alakazam_shiny,2,,Before Attacking: Gain Shield 3 this round.,Shield 3
 grunt_alolan_golem_shiny_1,Alolan Geodude (Shiny),line_alolan_golem_shiny,2,1,Defeat: Raise chaos by 2.,
