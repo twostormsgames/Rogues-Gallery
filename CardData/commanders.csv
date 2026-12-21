@@ -1,6 +1,6 @@
 id,name,influence,power,hp,shield,chaos_threshold,passive_text,passive_keywords
 commander_charizard,Charizard,13,4,5,,6,Passive: Your villains that are alone at their location have +1 power.,
-commander_blastoise,Blastoise,13,3,2,4,8,Round Start: Give Shield 2 to a random one of your villains in play.,Shield 2
+commander_blastoise,Blastoise,13,3,2,4,8,Round Start: Give Shield 2 to a random one of your villains this round.,Shield 2
 commander_venusaur,Venusaur,13,2,7,,13,Round End: Deal damage to a random location or wreck equal to the number of turns this round.,
 commander_typhlosion,Typhlosion,12,4,3,,11,Round Start: Ping 1 to the leftmost enemy rogue in the opponent's street.,Ping 1
 commander_feraligatr,Feraligatr,12,3,3,1,9,Passive: Your villains have +1 power while attacking landmarks or wrecks if an enemy villain is at their location.,

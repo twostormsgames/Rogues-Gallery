@@ -2,7 +2,7 @@ id,type,name,in_pool,hp,shield,attack,chaos_on_defeat,temp_chaos_on_defeat,rarit
 landmark_bills_house,landmark,Bill's House,yes,11,,,1,,1,"Reaction: when an ability moves a card to this location, that card gains Shield 1 this round.",Moved here: +Shield 1
 landmark_celadon_store,landmark,Celadon Store,yes,13,,,1,,1,"Defeat: each player discards the leftmost card in their hand, then draws 1 card.","Falls: all discard 1, draw 1"
 landmark_cerulean_cave,landmark,Cerulean Cave,yes,17,,,1,,5,Round End: ping 1 to the villain with the lowest power at this location.,Round end: ping 1 weakest
-landmark_cycling_road,landmark,Cycling Road,yes,11,,,1,,1,Reaction: a villain moved onto this location by an ability has +1 power this turn.,Moved here: +1 power
+landmark_cycling_road,landmark,Cycling Road,yes,11,,,1,,1,Reaction: a villain moved onto this location by an ability has +1 power this round.,Moved here: +1 power
 landmark_garys_house,landmark,Gary's House,yes,15,,,1,,1,"Defend: if the attacker is a rogue, raise chaos by 1.",Rogue attacks: +1 chaos
 landmark_gym,landmark,Gym,yes,20,,,1,,1,Passive: heroes at this location and the locations next to it deal 1 more damage.,Heroes nearby: +1 damage
 landmark_indigo_plateau,landmark,Indigo Plateau,yes,22,,,1,,4,Passive: villains at this location with power 3 or more have +1 power.,Power 3+: +1 power
