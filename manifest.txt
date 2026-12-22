@@ -1,8 +1,8 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	16
-game_version	77
+version	17
+game_version	78
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.77 is out, with a new Tutorial on the main menu.
+message	Version 0.78 is out, with a reworked Tutorial.
 file	d0ca0e406d99c58e5fb4a656f59fa16718412bd866554a038f3a26ff0f3c6643	26789	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	333dd8d10c670806429d44660b2b8518738f301169448953d605e041322f9a82	951	CardData/commanders.csv
