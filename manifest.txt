@@ -1,12 +1,12 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	20
-game_version	81
+version	21
+game_version	82
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.81 is out.
+message	Version 0.82 is out.
 file	d0ca0e406d99c58e5fb4a656f59fa16718412bd866554a038f3a26ff0f3c6643	26789	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	333dd8d10c670806429d44660b2b8518738f301169448953d605e041322f9a82	951	CardData/commanders.csv
-file	ad22d4f3aa1615f6ba91b05b829658da7ef3e0e64ae0e6daa99d8123f730f7c6	20981	CardData/grunts.csv
+file	e740b92c05787dd481485c70f1c18ef390895a309a11a6d5588e6a07236313fa	21190	CardData/grunts.csv
 file	373a8da1b5c2de65b854437606985c38cf61c17c93e59abf47bc7f993f7b3bda	8225	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
 file	db0af9d9ed5fa7d99c89f48422e0d6b9960337de7f3562fd394dd937e24f14ed	34852	CardData/rogues.csv

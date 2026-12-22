@@ -33,7 +33,7 @@ grunt_kakuna_1,Weedle,line_kakuna,1,,Reveals first. Before Attacking: Ping 1 to 
 grunt_kakuna_2,Weedle (Pixel),line_kakuna,3,,Defeat: Create a Stinger token (power 1) in your street.,
 grunt_kakuna_3,Weedle (Shiny Pixel),line_kakuna,3,,Reveals first.,Reveals first
 grunt_magneton_1,Magnemite,line_magneton,1,1,Reveal: +3 power this round.,
-grunt_magneton_2,Magnemite (Pixel),line_magneton,3,,Reveal: Give +1 power to my ally at this location this round.,
+grunt_magneton_2,Magnemite (Pixel),line_magneton,3,,"Before Attacking: If I'm on the right, give +1 power to my ally at this location this round.",
 grunt_magneton_3,Magnemite (Shiny Pixel),line_magneton,1,2,"Reveal: If alone, move the leftmost grunt in your street to this location; it attacks.",
 grunt_nidorina_1,Nidoran F,line_nidorina,3,,Reveal: Create a Stinger token (power 1) in your street.,
 grunt_nidorina_2,Nidoran F (Pixel),line_nidorina,1,,Before Attacking: Ping 1 to the weakest enemy villain at this location.,Ping 1
