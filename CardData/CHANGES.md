@@ -166,6 +166,10 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.
 
+## 2026-12-21 (Donphan, v0.76)
+
+- A location with no card in it is still a location: sideways moves go into it. They stop only at the end of the row or when the mover's two spots there are taken.
+
 ## 2026-12-21 (Donphan fix, v0.75)
 
 - "Move ... to the adjacent location on its left/right" (Donphan, Phanpy, pushes) now also goes onto wrecks. Before, a wreck stopped it, so late in a game Donphan almost never rolled.
