@@ -1,9 +1,9 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	13
-game_version	74
+version	14
+game_version	75
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.74: ability bonuses on the cards, rogue masks on grunts, updated cards
-file	609ea75f723d833d23858a345a9d8ddd5909549c0ad417bea5ab182db73d63b6	24768	CardData/CHANGES.md
+message	Version 0.75: Donphan rolls onto wrecks
+file	cb81fe5761b7cbee963687b85c52e2e22f7fa0254a4636fb75c82734eca931e5	24989	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	d56789c5639785b8603c95b0ce5a7f53b9e597936219b05d5adc45f2df01cf3c	989	CardData/commanders.csv
 file	ad22d4f3aa1615f6ba91b05b829658da7ef3e0e64ae0e6daa99d8123f730f7c6	20981	CardData/grunts.csv

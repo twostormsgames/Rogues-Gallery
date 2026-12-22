@@ -166,6 +166,10 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.
 
+## 2026-12-21 (Donphan fix, v0.75)
+
+- "Move ... to the adjacent location on its left/right" (Donphan, Phanpy, pushes) now also goes onto wrecks. Before, a wreck stopped it, so late in a game Donphan almost never rolled.
+
 ## 2026-12-21 (ruling 73)
 - `marks.csv`: chaos back to the first values of ruling 72: heroes 2 to 5, landmarks 3 to 7 by health. Tauros reads "other heroes at this location and the locations next to it deal 1 more damage".
 - `grunts.csv`: Natu ends with "; it attacks".
