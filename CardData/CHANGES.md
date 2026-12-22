@@ -166,6 +166,17 @@ The CSVs in this folder started as the hand-off package's `data/` folder. These 
 ## Still open
 - Art: the art manifest still uses three styles; shiny pixel exists now. Art is matched to cards in a later milestone.
 
+## 2026-12-21 (chaos rework "adjusted D", v0.77, not published yet)
+
+- New rule `defeat_chaos_kept` = 1: the personal chaos (temp_chaos_on_defeat) a defeated hero, civilian or landmark gives is kept by that player for the rest of the game. Turf chaos and "this round" chaos from abilities still end with the round.
+- Heroes give 1-5 in all, at least 1 shared, tiered by HP + 1.5 x shield + power + 0.5 x rarity: Mew 3+2; Ho-Oh 2+2, Lugia 2+2, Mewtwo 3+1; Articuno, Dragonite, Moltres, Zapdos 2+1; Entei, Raikou, Suicune 1+2; Kangaskhan, Lapras, Machamp, Omastar, Poliwrath 2+0; Alolan Marowak, Primeape 1+1; the other 11 heroes 1+0.
+- Landmarks: rarity 4+ give 4 (Cerulean Cave 3+1, Indigo Plateau 2+2), rarity 2-3 give 3, the rest 2 (14+ HP), 1 (12-13 HP) or 0 (under 12 HP).
+- Civilians give 1 personal; Unown and Porygon (rarity 5-9) 1+1; Celebi unchanged.
+- Chaos thresholds: rogues and commanders at 6-10 go up by 1; nothing below 5 (only Magneton and Meganium at 5); 13 stays the top.
+- Measured (4000 games): rogues on 72% of the time from when they are drawn, commanders 38% from the start of the game.
+- Owner's own edits afterwards: `commanders.csv` lost the `passive_keywords` note column; Venusaur threshold 12, Meganium threshold 6 and "Heal 2", Pikachu "location each round", Feraligatr "...while attacking Marks if an enemy villain is at their location" (the game reads "Marks" as heroes and civilians); `marks.csv` Mt Moon 0+2, Pokecenter 2+0.
+- `marks.csv`: the column `temp_chaos_on_defeat` is now `personal_chaos_on_defeat` (owner). The game still reads the old name in an old file.
+
 ## 2026-12-21 (Donphan, v0.76)
 
 - A location with no card in it is still a location: sideways moves go into it. They stop only at the end of the row or when the mover's two spots there are taken.
