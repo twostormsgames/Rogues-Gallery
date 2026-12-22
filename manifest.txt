@@ -1,15 +1,15 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	21
-game_version	82
+version	22
+game_version	83
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.82 is out.
-file	d0ca0e406d99c58e5fb4a656f59fa16718412bd866554a038f3a26ff0f3c6643	26789	CardData/CHANGES.md
+message	Version 0.83: Charmeleon has 3 power, Magnemite (Pixel) now acts after attacking, and power bonuses say if attacking.
+file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	333dd8d10c670806429d44660b2b8518738f301169448953d605e041322f9a82	951	CardData/commanders.csv
-file	e740b92c05787dd481485c70f1c18ef390895a309a11a6d5588e6a07236313fa	21190	CardData/grunts.csv
+file	63f56ae88c5ebc8b45116d86928da229414a880e3fbd4b5a3b0e6187cb18cd59	21224	CardData/grunts.csv
 file	373a8da1b5c2de65b854437606985c38cf61c17c93e59abf47bc7f993f7b3bda	8225	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	db0af9d9ed5fa7d99c89f48422e0d6b9960337de7f3562fd394dd937e24f14ed	34852	CardData/rogues.csv
+file	d192029b4d93971d0f32f6c14fcf60bb723c1aa9e6dd6b1d17016b2bc67e0677	34877	CardData/rogues.csv
 file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png

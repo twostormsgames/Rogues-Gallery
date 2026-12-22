@@ -2,6 +2,11 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2026-12-22
+- `grunts.csv`, `rogues.csv`: "+N power this round against X" now reads "+N power this round if attacking X" (12 cards). A defence text would say "if defending against X"; none do yet.
+- `grunts.csv`: grunt_magneton_2 (Magnemite, Pixel) is After Attacking instead of Before Attacking.
+- `rogues.csv`: rogue_charmeleon power 2 -> 3.
+
 ## 2026-12-13
 - `commanders.csv`: influence 12 -> 13 for all six commanders (the spec's default is now 13).
 - `rogue_forms.csv`: rewritten. The Eevee form now depends on where the first Eevee grunt dies: landmark = Flareon, hero = Umbreon, wreck = Jolteon, street = Vaporeon, discarded from hand = Espeon, civilian = no rogue (the grunt is discarded and a later Eevee grunt can still create the rogue). There is no default form any more.
