@@ -1,13 +1,13 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	25
-game_version	87
+version	26
+game_version	88
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.87: smoother tutorial and turf chaos.
+message	Version 0.88: landmarks rebalanced, plus Diglett's Cave and Viridian Forest.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
-file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
+file	b4db3869c92f64411a27bbf8f428ad6d2fda0c42e4066ea7bfd8a0f412d9449f	29563	CardData/art_manifest.csv
 file	b9f567dd231e7d63e6db3a6782bb01e9eb8749ed1ea0dbbedb0dc300c2940de9	951	CardData/commanders.csv
 file	63f56ae88c5ebc8b45116d86928da229414a880e3fbd4b5a3b0e6187cb18cd59	21224	CardData/grunts.csv
-file	d65b76be2053955cb61a59715c7509fc6624529c07671232a926421a3547ce81	8225	CardData/marks.csv
+file	fc359e6d81ccc13fcf242ec42690684d77c0f808dac9451b7b60cc0f6d8a623f	12067	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
 file	d9558c69d44cc441fa1117a6f8cfdee1aa38a5ad0b3300ce226c589c97aa5194	34968	CardData/rogues.csv
 file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv
@@ -16,6 +16,7 @@ file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-
 file	b87706cf3be5cabc73331f65a979821b63544069b114dbfd5436dd348c2f14e7	4968	card-art/locations/celadon_store.png
 file	af7437ec116ee85ca05c3e73df44f4c90b427fee64c8cb3601c5e31d8590585e	7869	card-art/locations/cerulean_cave.png
 file	fd82b4972849bfb18efc580330333b2743c3e26099b3d28ba04d4045ea52be73	26302	card-art/locations/cycling_road.png
+file	cbd5dbaaa474b33cbc595e4305abd1081e9d1e023e8e53c0974ffeb7415312a7	422494	card-art/locations/digletts_cave.png
 file	195aadf42913814dc00a9903eadc00d75db0fe02d7a3b0e28b31984b7db5a844	14419	card-art/locations/garys_house.png
 file	51cf15ed917ac0cffbc9b1c63767127c10fab10e888aefae602aa238032df920	2882	card-art/locations/gym.png
 file	da186ddf3705cabccd1f6d7db8e3f2cbbadf18e072fdd3a830e76ebe99716be3	26724	card-art/locations/indigo_plateau.png
@@ -32,6 +33,7 @@ file	e354ddeb2777446ee009889412bd927db967b153b98b184127dd4676bd0c8ec1	34638	card
 file	43e4f0d6f622cd3a2d81761fb3f6e1a16b6a2e052a69c865de02d920ad0615a0	6973	card-art/locations/silph_co.png
 file	590c9f5f13a6d3bf6593fd9dd3049a9884843769527f570496521c374e7da71e	14399	card-art/locations/ss_anne.png
 file	73e2b8e92df29a292d1953f7a8eae00c5cabe84bc635c0ae757aacf99e8508e6	9798	card-art/locations/victory_road.png
+file	fbf8a85da820f997f3ce9634a45787582c0c124677ccc2cb650ff410ba0730b0	31538	card-art/locations/viridian_forest.png
 file	15c9050313a8416ba7d3e02806e97782dd5d90566331a8d1e5ae8be1baeb7c01	651	card-art/pixel-shiny/abra-pixel-shiny.png
 file	bc55c206c9160f54746b4252d4f58b8f5706eb54e3356e52482147581c8b6ce9	569	card-art/pixel-shiny/bellsprout-pixel-shiny.png
 file	483c833f5be0cc94f5c8c9d65cab6bfe99006d47ae08e3579bddfd7eb3414a4e	675	card-art/pixel-shiny/exeggcute-pixel-shiny.png
