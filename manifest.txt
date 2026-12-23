@@ -1,13 +1,13 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	23
-game_version	85
+version	24
+game_version	86
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.85: a clearer tutorial and new deck editor buttons.
+message	Version 0.86: Charizard, Blastoise, Meganium and Pikachu rebalanced; Moltres and Aerodactyl swap abilities.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
-file	333dd8d10c670806429d44660b2b8518738f301169448953d605e041322f9a82	951	CardData/commanders.csv
+file	b9f567dd231e7d63e6db3a6782bb01e9eb8749ed1ea0dbbedb0dc300c2940de9	951	CardData/commanders.csv
 file	63f56ae88c5ebc8b45116d86928da229414a880e3fbd4b5a3b0e6187cb18cd59	21224	CardData/grunts.csv
-file	373a8da1b5c2de65b854437606985c38cf61c17c93e59abf47bc7f993f7b3bda	8225	CardData/marks.csv
+file	d65b76be2053955cb61a59715c7509fc6624529c07671232a926421a3547ce81	8225	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
 file	d9558c69d44cc441fa1117a6f8cfdee1aa38a5ad0b3300ce226c589c97aa5194	34968	CardData/rogues.csv
 file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv

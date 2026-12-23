@@ -19,7 +19,7 @@ landmark_seafoam_islands,landmark,Seafoam Islands,yes,13,,,1,2,3,Before Defendin
 landmark_silph_co,landmark,Silph Co,yes,20,,,1,1,1,Passive: heroes and civilians at adjacent locations take 1 less damage from villain attacks.,Adjacent: 1 less damage
 landmark_ss_anne,landmark,SS Anne,yes,14,,,1,1,1,Passive: Reveals first and Reveals last do nothing for villains attacking this location.,No Reveals first/last here
 landmark_victory_road,landmark,Victory Road,yes,18,,,2,1,3,"Defend: if the attacker's power is 2 or less, it takes 1 damage.",Power 1-2 attackers take 1
-hero_aerodactyl,hero,Aerodactyl,yes,5,,2,1,,1,"Defeat: push all villains away, if possible.",
+hero_aerodactyl,hero,Aerodactyl,yes,5,,2,1,,1,"Defend: if the attacker is a rogue, it loses 1 life.",
 hero_alolan_marowak,hero,Alolan Marowak,yes,3,2,4,1,1,2,Defeat: ping 1 to every villain at this location.,
 hero_alolan_persian,hero,Alolan Persian,yes,4,,3,1,,2,Round End: ping 1 to the strongest villain at this location.,
 hero_articuno,hero,Articuno,yes,8,,1,2,1,7,Before Defending: the attacker has -1 power this turn.,
@@ -39,7 +39,7 @@ hero_machamp,hero,Machamp,yes,7,1,2,2,,1,Before Attacking: ping 1 to the stronge
 hero_magmar,hero,Magmar,yes,5,,3,1,,1,Defend: the attacker takes 1 damage.,
 hero_mew,hero,Mew,yes,10,3,0,3,2,10,Before Attacking: gain 1 attack.,
 hero_mewtwo,hero,Mewtwo,yes,9,,4,3,1,8,After Attacking: return the villain with the lowest power at this location to its owner's hand.,
-hero_moltres,hero,Moltres,yes,6,,2,2,1,7,"Defend: if the attacker is a rogue, it loses 1 life.",
+hero_moltres,hero,Moltres,yes,6,,2,2,1,7,"Defeat: push all villains away, if possible.",
 hero_omastar,hero,Omastar,yes,4,2,2,2,,1,Defend: the attacker takes 1 damage.,
 hero_pinsir,hero,Pinsir,yes,5,,2,1,,1,Before Attacking: ping 1 to the strongest villain at this location.,
 hero_poliwrath,hero,Poliwrath,yes,4,2,2,2,,1,"Defeat: push all villains away, if possible.",
