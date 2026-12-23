@@ -1,15 +1,15 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	26
-game_version	88
+version	27
+game_version	89
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.88: landmarks rebalanced, plus Diglett's Cave and Viridian Forest.
+message	Version 0.89: big card rebalance, and Defend now happens before the hit.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	b4db3869c92f64411a27bbf8f428ad6d2fda0c42e4066ea7bfd8a0f412d9449f	29563	CardData/art_manifest.csv
-file	b9f567dd231e7d63e6db3a6782bb01e9eb8749ed1ea0dbbedb0dc300c2940de9	951	CardData/commanders.csv
-file	63f56ae88c5ebc8b45116d86928da229414a880e3fbd4b5a3b0e6187cb18cd59	21224	CardData/grunts.csv
-file	fc359e6d81ccc13fcf242ec42690684d77c0f808dac9451b7b60cc0f6d8a623f	12067	CardData/marks.csv
+file	6660c184d6ef5971a55083571a9ab1ed31fa2eb4e364616877db783d73bb7d5d	956	CardData/commanders.csv
+file	7a78cd526fe4b037ce7d94e7750d5f824ab7c44557f92ea88053f6fd91bf5a3b	20997	CardData/grunts.csv
+file	b5942ec6159a088f91f3c14f4194917c14f554a2f2e3be01aa0a64a8676e1559	12074	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	d9558c69d44cc441fa1117a6f8cfdee1aa38a5ad0b3300ce226c589c97aa5194	34968	CardData/rogues.csv
+file	78203728ff27392fcf6f9044f7263be24f9d0f26b2f0e92fa761aecd869c65fe	34221	CardData/rogues.csv
 file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
