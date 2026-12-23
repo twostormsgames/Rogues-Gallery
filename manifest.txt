@@ -1,13 +1,13 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	27
-game_version	89
+version	28
+game_version	90
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.89: big card rebalance, and Defend now happens before the hit.
+message	Version 0.90: heroes and civilians rebalanced.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	b4db3869c92f64411a27bbf8f428ad6d2fda0c42e4066ea7bfd8a0f412d9449f	29563	CardData/art_manifest.csv
 file	6660c184d6ef5971a55083571a9ab1ed31fa2eb4e364616877db783d73bb7d5d	956	CardData/commanders.csv
 file	7a78cd526fe4b037ce7d94e7750d5f824ab7c44557f92ea88053f6fd91bf5a3b	20997	CardData/grunts.csv
-file	b5942ec6159a088f91f3c14f4194917c14f554a2f2e3be01aa0a64a8676e1559	12074	CardData/marks.csv
+file	db96c63d6100104f17f66a7adedc3cd8c94f9567962868a52994ef0e0a351fd4	12241	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
 file	78203728ff27392fcf6f9044f7263be24f9d0f26b2f0e92fa761aecd869c65fe	34221	CardData/rogues.csv
 file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv
