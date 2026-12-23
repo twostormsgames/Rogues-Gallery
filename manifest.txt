@@ -1,8 +1,8 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	24
-game_version	86
+version	25
+game_version	87
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.86: Charizard, Blastoise, Meganium and Pikachu rebalanced; Moltres and Aerodactyl swap abilities.
+message	Version 0.87: smoother tutorial and turf chaos.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	bc6e71f76cedbb9a3c46675af8e8765bb27ee30d51a3eb9f400679c72984ef38	29196	CardData/art_manifest.csv
 file	b9f567dd231e7d63e6db3a6782bb01e9eb8749ed1ea0dbbedb0dc300c2940de9	951	CardData/commanders.csv
