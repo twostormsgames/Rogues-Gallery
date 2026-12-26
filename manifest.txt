@@ -1,8 +1,8 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	29
+version	30
 game_version	91
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.90: heroes and civilians rebalanced.
+message	Version 0.91: strike, a new stat under power.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	b4db3869c92f64411a27bbf8f428ad6d2fda0c42e4066ea7bfd8a0f412d9449f	29563	CardData/art_manifest.csv
 file	2b24080f1429db4f200c013af7bdcfab46ff667f75591f4e79cba462104d6dc2	1013	CardData/commanders.csv
