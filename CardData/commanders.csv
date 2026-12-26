@@ -1,6 +1,6 @@
 id,name,influence,power,Strike,hp,shield,chaos_threshold,passive_text
 commander_blastoise,Blastoise,13,3,,2,4,7,Round Start: Give Shield 2 to a random one of your villains this round.
-commander_charizard,Charizard,13,4,0+,5,,8,"Reaction: When your villains attack alone, give them +1 power this round. Passive: +1 Strike if I'm alone."
+commander_charizard,Charizard,13,4,0+,5,,8,"Reaction: When your villains attack alone, give them +1 power this round. +1 Strike if I'm alone."
 commander_feraligatr,Feraligatr,12,3,1,3,1,10,Passive: Your villains have +1 power while attacking Marks if an enemy villain is at their location.
 commander_meganium,Meganium,12,3,,6,1,6,Round Start: Heal 3 to the most damaged of your rogues in play.
 commander_pikachu,Pikachu,10,2,2,4,,9,"Reaction: The first time one of your villains attacks a location with an enemy villain there each round, give it +1 Strike this round."

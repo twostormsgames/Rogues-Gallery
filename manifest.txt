@@ -1,15 +1,15 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	30
-game_version	91
+version	31
+game_version	92
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.91: strike, a new stat under power.
+message	Version 0.92: a new tutorial, and a Passive shield ends when its giver falls.
 file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
 file	b4db3869c92f64411a27bbf8f428ad6d2fda0c42e4066ea7bfd8a0f412d9449f	29563	CardData/art_manifest.csv
-file	2b24080f1429db4f200c013af7bdcfab46ff667f75591f4e79cba462104d6dc2	1013	CardData/commanders.csv
-file	bd5b8d5114a2fb92918f882b700e935450861f707bebea2c3349f2d09dc5f464	19640	CardData/grunts.csv
+file	4e4401b186fbb3bec33d6f9af4416942b4759991b81b576f5a631d25bcf9d239	1004	CardData/commanders.csv
+file	fdfa09badf85e6e6bf4bd95016730e357ae3899139e10546eb972743a76d82a5	19298	CardData/grunts.csv
 file	b4925f678b3fd5df877491cc16edba4b8075565edd33aa010ebd8555edbbcb3f	12253	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	cc0154556d7f02db8dc064a739cd246a36041fb871b9a59e2b28a32339e739f4	33459	CardData/rogues.csv
+file	f16f06774143a4dd0694e2b6563ef12fb9f9ad19fa5310a66395f12db2aa6f2b	33387	CardData/rogues.csv
 file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
