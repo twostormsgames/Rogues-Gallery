@@ -2,6 +2,12 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2026-12-28
+- The owner's new abilities in `grunts.csv`, `rogues.csv` and `marks.csv`; the game reads all of them (ruling 81 in docs/PROGRESS.md).
+- One way of writing in the texts of `grunts.csv`, `rogues.csv`, `commanders.csv` and `marks.csv` (121 cells): Power, Strike and Shield with a capital, "I am" -> "I'm", a capital after a label and at the start of a sentence. No ability changed. The column `Strike` is now `strike`.
+- Typos: Flareon "his" -> "hits"; Sunkern (Pixel) "an location"; Larvitar "Strike(2)"; Golbat "Reveals:" -> "Reveal:"; Jolteon and Typhlosion "Strike to the" / "Strike 1 to the" -> "Strike the" / "Strike (1) the"; "Ditto in disguise".
+- `art_manifest.csv`: Ditto's picture now belongs to `hero_ditto`. `rules.csv`: new `ditto_chance_one_in` 151.
+
 ## 2026-12-22
 - `grunts.csv`, `rogues.csv`: "+N power this round against X" now reads "+N power this round if attacking X" (12 cards). A defence text would say "if defending against X"; none do yet.
 - `grunts.csv`: grunt_magneton_2 (Magnemite, Pixel) is After Attacking instead of Before Attacking.

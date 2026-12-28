@@ -1,16 +1,16 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	31
-game_version	92
+version	32
+game_version	93
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.92: a new tutorial, and a Passive shield ends when its giver falls.
-file	48ef3a796202c5af030c15c3a3cddef7ad4c23110ea1fb27582503707ebbad77	27136	CardData/CHANGES.md
-file	b4db3869c92f64411a27bbf8f428ad6d2fda0c42e4066ea7bfd8a0f412d9449f	29563	CardData/art_manifest.csv
-file	4e4401b186fbb3bec33d6f9af4416942b4759991b81b576f5a631d25bcf9d239	1004	CardData/commanders.csv
-file	fdfa09badf85e6e6bf4bd95016730e357ae3899139e10546eb972743a76d82a5	19298	CardData/grunts.csv
-file	b4925f678b3fd5df877491cc16edba4b8075565edd33aa010ebd8555edbbcb3f	12253	CardData/marks.csv
+message	Version 0.93: new card abilities, damage lights up its symbol, and watch out for Dittos in disguise.
+file	167845afbbcd71ad209774dc3c1ebccba29f77cda16a3bdeba1f9b69fc3c841d	27914	CardData/CHANGES.md
+file	7883fef1742a3a4a9b252e99d2a25018410159c7c1edf35d65f21e10022e04bb	29555	CardData/art_manifest.csv
+file	aecd0d1ced58c0b94c5607c9dc55316be46ebc29946d8bb483486efd637be814	1003	CardData/commanders.csv
+file	7fd09a85fdace1adc2a7b3bdda4cce609d5c7eb2866d8998198926d5f3418508	19296	CardData/grunts.csv
+file	55fe2df64f80fca1f22227a1e98a07a29f0f79303e8a3ff0bc06929c77a37515	12835	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	f16f06774143a4dd0694e2b6563ef12fb9f9ad19fa5310a66395f12db2aa6f2b	33387	CardData/rogues.csv
-file	eb0521e893105086af40f05df67bd21c5ff2b1c4c9da08a2e19d35e7e1265787	7134	CardData/rules.csv
+file	c18450cc27c5d3a3fc811f8c20485d6277a4eae8935c041474a99715852f42e1	33414	CardData/rogues.csv
+file	52086b26b051dba189b4024aef676fab260de3753fc1fbaf64ce2552d61e9417	7354	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
 file	b87706cf3be5cabc73331f65a979821b63544069b114dbfd5436dd348c2f14e7	4968	card-art/locations/celadon_store.png
