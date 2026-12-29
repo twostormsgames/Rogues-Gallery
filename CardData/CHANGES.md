@@ -2,6 +2,16 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2026-12-29, version 0.94 (ruling 83)
+- `rules.csv`: `mulligan` is now `second_player_mulligan` (1): only the player going second may replace starting cards, and who goes first is random. 0 = that player draws `extra_card_second_player` cards instead.
+
+## 2026-12-28, version 0.94 (ruling 82)
+- `rogues.csv`: two ability boxes. `ability_text` always works; `threshold_text` waits for `chaos_threshold`. Most abilities moved to the second box as they were. Always on (Claude's judgement): Croconaw, Haunter, Kadabra, Nidorina, Nidorino, Pupitar's power against civilians, Weepinbell's draw, Dodrio's return, Espeon, Marowak, Scizor, Alakazam, Beedrill, Gengar and Victreebel (Shiny); with no threshold at all: Hisuian Arcanine, Ursaring, Forretress, Crobat (Shiny). Thresholds spread from 6-13 to 5-15 in the same order.
+- `commanders.csv`: influence 13 Pikachu; 16 Feraligatr, Meganium, Typhlosion; 18 Blastoise, Charizard, Venusaur. Their ability (`passive_text`) always waits for the threshold; thresholds 6-14. Typhlosion says Strike, without (1).
+- `grunts.csv`: Vulpix returns to its street before it is hit at a landmark; Onix (1 power, 2 shield) is 0+ with +1 Power for every villain that attacked before it this round.
+- `marks.csv`: new columns `hp_2` to `hp_5` (a landmark's further HP tiers), `reward_chaos`, `reward_cards`, `old_ability` (what a card had before, for the owner to look through). Landmarks have no shield. Heroes have only Defeat abilities (or none), civilians none. Heroes 1 health less, Mew and Mewtwo 3 less, nobody above 10 health + shield; the tutorial's cards unchanged. The columns for chaos on defeat are gone.
+- `rules.csv`: `opening_hand` 4, `draw_per_round` 1, `start_locations` 3; new `chaos_per_defeat` 1 and `landmark_tier_chaos` 1; `delayed_reveal_at_wrecks` removed.
+
 ## 2026-12-28
 - The owner's new abilities in `grunts.csv`, `rogues.csv` and `marks.csv`; the game reads all of them (ruling 81 in docs/PROGRESS.md).
 - One way of writing in the texts of `grunts.csv`, `rogues.csv`, `commanders.csv` and `marks.csv` (121 cells): Power, Strike and Shield with a capital, "I am" -> "I'm", a capital after a label and at the start of a sentence. No ability changed. The column `Strike` is now `strike`.

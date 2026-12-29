@@ -1,16 +1,16 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	32
-game_version	93
+version	33
+game_version	94
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.93: new card abilities, damage lights up its symbol, and watch out for Dittos in disguise.
-file	167845afbbcd71ad209774dc3c1ebccba29f77cda16a3bdeba1f9b69fc3c841d	27914	CardData/CHANGES.md
+message	Version 0.94: threshold abilities, wrecks count power, landmark health tiers, new rewards, random first player. Get the new version to play.
+file	0da97b161f3475bf483a54843eebedd7e4b60484a0c1a06e4fd6424d8501b622	29727	CardData/CHANGES.md
 file	7883fef1742a3a4a9b252e99d2a25018410159c7c1edf35d65f21e10022e04bb	29555	CardData/art_manifest.csv
-file	aecd0d1ced58c0b94c5607c9dc55316be46ebc29946d8bb483486efd637be814	1003	CardData/commanders.csv
-file	7fd09a85fdace1adc2a7b3bdda4cce609d5c7eb2866d8998198926d5f3418508	19296	CardData/grunts.csv
-file	55fe2df64f80fca1f22227a1e98a07a29f0f79303e8a3ff0bc06929c77a37515	12835	CardData/marks.csv
+file	e069d3f4dd242d880436d831fde7ce646ba187aa5d7c10a9c90a0f3e91b073ad	1000	CardData/commanders.csv
+file	bc3fdcb6b40de09f079f49be2099cb2247446c3a0906e24b38b0172c9ef4565c	18973	CardData/grunts.csv
+file	49399f947999a07496437e92db75b7084b6bcb7a5af9b0036854a0d33d6968d8	10044	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	c18450cc27c5d3a3fc811f8c20485d6277a4eae8935c041474a99715852f42e1	33414	CardData/rogues.csv
-file	52086b26b051dba189b4024aef676fab260de3753fc1fbaf64ce2552d61e9417	7354	CardData/rules.csv
+file	83adf6fd394c2b33d65957222f140a49d0b391ac845eab441354d423c52feb68	33522	CardData/rogues.csv
+file	ea265f5f1f0456a4a8e422318e9dc566428d7a7ee531bc5ac020ea05fb2543c1	7389	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
 file	b87706cf3be5cabc73331f65a979821b63544069b114dbfd5436dd348c2f14e7	4968	card-art/locations/celadon_store.png
