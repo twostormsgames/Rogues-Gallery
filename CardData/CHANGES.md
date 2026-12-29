@@ -2,6 +2,10 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2026-12-29, version 0.95 (ruling 84)
+- `marks.csv`: the tutorial's Routes and the landmarks they borrow their picture from have the same health: Route 1 = Pokemart 15 / 8 (Pokemart was 17 / 9), Route 2 = Diglett's Cave 16 / 8 / 4 (were 16 / 8 and 16 / 10 / 4), Route 3 = Mt Moon 13 / 6 (Mt Moon was 16 / 8).
+- `marks.csv`: at most four health numbers on a landmark, so the column `hp_5` is gone; Indigo Plateau 25 / 18 / 12 / 6 (was 25 / 20 / 15 / 10 / 5).
+
 ## 2026-12-29, version 0.94 (ruling 83)
 - `rules.csv`: `mulligan` is now `second_player_mulligan` (1): only the player going second may replace starting cards, and who goes first is random. 0 = that player draws `extra_card_second_player` cards instead.
 
