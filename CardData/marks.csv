@@ -20,36 +20,36 @@ landmark_seafoam_islands,landmark,Seafoam Islands,yes,14,9,4,,,,,,3,Defend: The 
 landmark_silph_co,landmark,Silph Co,yes,19,12,6,,,,,,1,Passive: Heroes and civilians at adjacent locations take 1 less damage from villain attacks.,Adjacent: 1 less damage,
 landmark_ss_anne,landmark,SS Anne,yes,15,7,,,,,,,1,Passive: Reveals first and Reveals last do nothing for villains attacking this location.,No Reveals first/last here,
 landmark_victory_road,landmark,Victory Road,yes,18,12,7,2,,,,,3,"Defend: If the attacker's Power is 2 or less, it takes 1 damage.",Power 1-2 attackers take 1,
-landmark_viridian_forest,landmark,Viridian Forest,yes,11,,,,,,,,1,Defeat: Create a Stinger token in each player's street.,Defeat: Stinger token for all,
-hero_aerodactyl,hero,Aerodactyl,yes,6,,,,,2,1,,1,,,"Defend: If the attacker is a rogue, it loses 1 life."
-hero_alolan_marowak,hero,Alolan Marowak,yes,4,,,,2,4,1,,2,Defeat: Strike (1) every villain at this location.,,Defeat: Strike (1) every villain at this location.
-hero_alolan_persian,hero,Alolan Persian,yes,5,,,,,3,1,,2,Defeat: Strike (2) the strongest villain at this location.,,Round End: Strike (1) the strongest villain at this location.
-hero_articuno,hero,Articuno,yes,9,,,,,1,2,,7,Defeat: Return every villain at this location to its owner's street.,,Defend: The attacker has -1 Power this turn.
-hero_dragonite,hero,Dragonite,yes,9,,,,1,2,2,,6,Defeat: Raise chaos by 2.,,Passive: Takes 1 less damage from each villain attack.
-hero_electabuzz,hero,Electabuzz,yes,5,,,,,3,1,,1,,,Reaction: Each villain that reveals at this location takes 1 damage.
-hero_entei,hero,Entei,yes,7,,,,,3,2,,5,Defeat: Strike (3) the strongest villain at this location.,,"Round End: If both players have villains at this location, deal 1 damage to every villain at this location."
+landmark_viridian_forest,landmark,Viridian Forest,yes,11,7,,,,,,,1,Defeat: Create a Stinger token in each player's street.,Defeat: Stinger token for all,
+hero_aerodactyl,hero,Aerodactyl,yes,6,,,,1,3,1,,1,,,"Defend: If the attacker is a rogue, it loses 1 life."
+hero_alolan_marowak,hero,Alolan Marowak,yes,4,,,,0+,4,1,,2,+1 Shield for every villain here.,,Defeat: Strike (1) every villain at this location.
+hero_alolan_persian,hero,Alolan Persian,yes,5,,,,,3,1,,2,Defeat: Return every villain at this location to its owner's street.,,Round End: Strike (1) the strongest villain at this location.
+hero_articuno,hero,Articuno,yes,7,,,,2,2,2,1,7,,,Defend: The attacker has -1 Power this turn.
+hero_dragonite,hero,Dragonite,yes,6,,,,2,3,1,1,6,Defeat: Raise chaos by 2.,,Passive: Takes 1 less damage from each villain attack.
+hero_electabuzz,hero,Electabuzz,yes,5,,,,,3,1,,1,Defeat: Strike (2) every villain at this location.,,Reaction: Each villain that reveals at this location takes 1 damage.
+hero_entei,hero,Entei,yes,7,,,,1,3,2,,5,"When I move at the end of a round, I skip a location if possible.",,"Round End: If both players have villains at this location, deal 1 damage to every villain at this location."
 hero_granbull,hero,Granbull,yes,6,,,,1,2,1,,1,,,"Defend: If the attacker is a rogue, it loses 1 life."
-hero_hitmonchan,hero,Hitmonchan,yes,6,,,,1,1,1,,1,,,Before Attacking: Strike (1) the strongest villain at this location.
-hero_hitmonlee,hero,Hitmonlee,yes,4,,,,,3,1,,1,,,"Defend: If the attacker's Power is 2 or less, it takes 1 damage."
-hero_ho_oh,hero,Ho-Oh,yes,9,,,,,4,3,,9,Defeat: Strike (2) every villain at this location.,,Defeat: Strike (2) every villain at this location.
+hero_hitmonchan,hero,Hitmonchan,yes,5,,,,1,1+,1,,1,+1 Power for each player with at least 1 villain here.,,Before Attacking: Strike (1) the strongest villain at this location.
+hero_hitmonlee,hero,Hitmonlee,yes,6,,,,,1+,1,,1,+1 Power for each player with at least 1 villain here.,,"Defend: If the attacker's Power is 2 or less, it takes 1 damage."
+hero_ho_oh,hero,Ho-Oh,yes,10,,,,1,2,0+,1,9,My chaos rewarded increases by 1 every round I'm at a location.,,Defeat: Strike (2) every villain at this location.
 hero_kabutops,hero,Kabutops,yes,4,,,,1,3,1,,1,,,"Defend: If the attacker's Power is 1 or less, it takes 1 damage."
 hero_kangaskhan,hero,Kangaskhan,yes,6,,,,2,2,2,,1,,,Passive: Heroes and civilians at adjacent locations take 1 less damage from villain attacks.
 hero_lapras,hero,Lapras,yes,6,,,,3,1,2,,2,Defeat: Each player draws 1 card.,,Passive: Takes 1 less damage from each villain attack.
-hero_lickitung,hero,Lickitung,yes,5,,,,,2,1,,1,Defeat: Strike (1) every villain at this location.,,Defeat: Strike (1) every villain at this location.
-hero_lugia,hero,Lugia,yes,8,,,,2,2,3,,9,Defeat: Return the strongest villain at this location to its owner's hand.,,Passive: Takes 1 less damage from each villain attack.
-hero_machamp,hero,Machamp,yes,7,,,,1,2,2,,1,,,Before Attacking: Strike (1) the strongest villain at this location.
-hero_magmar,hero,Magmar,yes,6,,,,,3,1,,1,,,Defend: The attacker takes 1 damage.
-hero_mew,hero,Mew,yes,10,,,,1,1,4,,10,Defeat: Each player draws 2 cards.,,Before Attacking: Gain 1 attack.
-hero_mewtwo,hero,Mewtwo,yes,10,,,,3,4,4,,8,Defeat: Return every villain at this location to its owner's hand.,,After Attacking: Return the villain with the lowest Power at this location to its owner's hand.
-hero_moltres,hero,Moltres,yes,9,,,,,3,2,,7,Defeat: Strike (2) every villain at adjacent locations.,,+1 Power for every villain at my location.
-hero_omastar,hero,Omastar,yes,5,,,,2,2,2,,1,,,Defend: The attacker takes 1 damage.
-hero_pinsir,hero,Pinsir,yes,5,,,,,2,1,,1,,,Before Attacking: Strike (2) the strongest villain at this location.
+hero_lickitung,hero,Lickitung,yes,7,,,,,2,1,,1,,,Defeat: Strike (1) every villain at this location.
+hero_lugia,hero,Lugia,yes,10,,,,1,2,0+,1,9,My chaos rewarded increases by 1 every round I'm at a location.,,Passive: Takes 1 less damage from each villain attack.
+hero_machamp,hero,Machamp,yes,4,,,,,4,2,,1,,,Before Attacking: Strike (1) the strongest villain at this location.
+hero_magmar,hero,Magmar,yes,6,,,,,3,1,,1,Defeat: Strike (2) every villain at this location.,,Defend: The attacker takes 1 damage.
+hero_mew,hero,Mew,yes,10,,,,1,1,4,1,10,Defeat: Each player draws 2 cards.,,Before Attacking: Gain 1 attack.
+hero_mewtwo,hero,Mewtwo,yes,10,,,,3,5,4,1,8,Defeat: Return every villain at this location to its owner's hand.,,After Attacking: Return the villain with the lowest Power at this location to its owner's hand.
+hero_moltres,hero,Moltres,yes,9,,,,,3,2,1,7,,,+1 Power for every villain at my location.
+hero_omastar,hero,Omastar,yes,4,,,,2,2,2,,1,,,Defend: The attacker takes 1 damage.
+hero_pinsir,hero,Pinsir,yes,5,,,,,3,1,,1,,,Before Attacking: Strike (2) the strongest villain at this location.
 hero_poliwrath,hero,Poliwrath,yes,7,,,,,2,1,,1,"Defeat: Push all villains away, if possible.",,"Defeat: Push all villains away, if possible."
-hero_primeape,hero,Primeape,yes,5,,,,,4,1,,1,,,Before Attacking: Strike (1) the weakest villain at this location.
-hero_raikou,hero,Raikou,yes,6,,,,,3,2,,5,Defeat: Strike (2) the strongest villains at adjacent locations.,,Passive: All other heroes deal 1 more damage.
-hero_suicune,hero,Suicune,yes,8,,,,1,2,2,,5,Defeat: Heal 2 on every villain at this location.,,Passive: Heroes and civilians at adjacent locations take 1 less damage from villain attacks.
-hero_tauros,hero,Tauros,yes,6,,,,,3,1,,1,,,Passive: Other heroes at this location and the locations next to it deal 1 more damage.
-hero_zapdos,hero,Zapdos,yes,9,,,,,2,2,,7,Defeat: Strike (1) every villain in play.,,Before Attacking: Strike (1) every villain at adjacent locations.
+hero_primeape,hero,Primeape,yes,5,,,,,4,1,,1,"Defeat: Push all villains away, if possible.",,Before Attacking: Strike (1) the weakest villain at this location.
+hero_raikou,hero,Raikou,yes,6,,,,1,4,2,,5,"When I move at the end of a round, I skip a location if possible.",,Passive: All other heroes deal 1 more damage.
+hero_suicune,hero,Suicune,yes,8,,,,1,2,2,,5,"When I move at the end of a round, I skip a location if possible.",,Passive: Heroes and civilians at adjacent locations take 1 less damage from villain attacks.
+hero_tauros,hero,Tauros,yes,6,,,,,0+,1,,1,+1 Power for each villain here.,,Passive: Other heroes at this location and the locations next to it deal 1 more damage.
+hero_zapdos,hero,Zapdos,yes,8,,,,,4,2,1,7,,,Before Attacking: Strike (1) every villain at adjacent locations.
 civilian_aipom,civilian,Aipom,yes,4,,,,,,,1,1,,,
 civilian_caterpie,civilian,Caterpie,yes,3,,,,,,,1,1,,,
 civilian_celebi,civilian,Celebi,yes,1,,,,5,,2,2,10,,,Defend: The first attacker each round makes its owner draw 1 card.

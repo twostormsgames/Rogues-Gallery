@@ -2,6 +2,14 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2026-12-29, version 0.96 (ruling 85)
+- `marks.csv`: the owner's rebalance of the heroes and their new texts; Lugia's reward 0+ (was 3).
+- `commanders.csv`: the owner's thresholds: Charizard 10, Pikachu 9, Meganium 7, Venusaur 15; Typhlosion strikes the leftmost enemy villain.
+- `grunts.csv`: far fewer shields, more strikes: 22 grunts changed by Claude with the owner's yes, and the owner's own changes. Krabby, Cubone, Staryu and Rhyhorn (the ones Claude had proposed to change) stay as they were.
+- `rogues.csv`: Piloswine 3/2/5, Skiploom power 2, Golduck power 3.
+- `rogues.csv`: the owner's rework of 29 rogues (ruling 86), Dodrio 3/1/2 among them. Claude only fixed the writing: "Reveals First" -> "Reveals first." (Arcanine, Dugtrio, Raichu (Shiny)), "at location" -> "at a location" and "Unexaust" -> "Unexhaust" (Xatu), "Strike to the" -> "Strike the" (Alolan Exeggutor), "All Heroes ... 1hp" -> "All heroes ... 1 HP" (Forretress).
+- `rules.csv`: `hero_intervention` is gone.
+
 ## 2026-12-29, version 0.95 (ruling 84)
 - `marks.csv`: the tutorial's Routes and the landmarks they borrow their picture from have the same health: Route 1 = Pokemart 15 / 8 (Pokemart was 17 / 9), Route 2 = Diglett's Cave 16 / 8 / 4 (were 16 / 8 and 16 / 10 / 4), Route 3 = Mt Moon 13 / 6 (Mt Moon was 16 / 8).
 - `marks.csv`: at most four health numbers on a landmark, so the column `hp_5` is gone; Indigo Plateau 25 / 18 / 12 / 6 (was 25 / 20 / 15 / 10 / 5).

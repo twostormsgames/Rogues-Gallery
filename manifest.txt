@@ -1,16 +1,16 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	34
-game_version	95
+version	35
+game_version	96
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.95: clearer hero lines, larger health tiers, new health for three landmarks, tutorial fixes. Get the new version to play.
-file	2839dffc643bbdd1af41df00c0e3cb9c72427beafc9aa11b6478659adb2abab5	30188	CardData/CHANGES.md
+message	Version 0.96: reworked grunts and rogues
+file	4ba48b44b4935177360cf6e063ec19003ed570b6595155382002133939f31c7f	31177	CardData/CHANGES.md
 file	7883fef1742a3a4a9b252e99d2a25018410159c7c1edf35d65f21e10022e04bb	29555	CardData/art_manifest.csv
-file	e069d3f4dd242d880436d831fde7ce646ba187aa5d7c10a9c90a0f3e91b073ad	1000	CardData/commanders.csv
-file	bc3fdcb6b40de09f079f49be2099cb2247446c3a0906e24b38b0172c9ef4565c	18973	CardData/grunts.csv
-file	a7c5fe783a0b3ef735e5091fc5a008ac459b0fd8684777b51ac827e2a9ed0c1c	9852	CardData/marks.csv
+file	ffc56d871388ade58b76f6d2d88cd76c639fa1f907a9068f38a67e31a81a01a4	1002	CardData/commanders.csv
+file	4a1b3d8380324aa8a5fc145abf3cfaed34efce755be452973510e7de6de85ebc	19040	CardData/grunts.csv
+file	12b28924ffdbbc187fd4f5743d6007b99138ab75d96cdfcf25afe178cc489a06	10062	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	83adf6fd394c2b33d65957222f140a49d0b391ac845eab441354d423c52feb68	33522	CardData/rogues.csv
-file	ea265f5f1f0456a4a8e422318e9dc566428d7a7ee531bc5ac020ea05fb2543c1	7389	CardData/rules.csv
+file	681203bb4157219bb72ab85c274e0d6fc00b5d60f6793fc5599414fddc96883b	34063	CardData/rogues.csv
+file	69175c7d44246fb4bc4b08ea7e52c1c3e4e1a2f41678b6c016a76ff92c92f1ab	7150	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
 file	b87706cf3be5cabc73331f65a979821b63544069b114dbfd5436dd348c2f14e7	4968	card-art/locations/celadon_store.png
