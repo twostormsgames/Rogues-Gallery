@@ -2,6 +2,12 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2027-01-01, version 0.97 (ruling 87)
+- The owner's changes: 32 grunts, and Forretress in `rogues.csv` (4 HP, "All heroes and villains here lose 1 HP").
+- `marks.csv`, the owner's: Dragonite 3* (global chaos) and 2 cards, rarity 8; Machamp 6 HP, 5 attack, rarity 3; Kabutops shield 2; Omastar 3 HP, shield 3; Kangaskhan and Lapras 1 chaos and 1 card; Suicune 3; rarities Ho-Oh and Lugia 10, Mewtwo 9, Alolan Marowak 3.
+- `grunts.csv` has a column `Notes` now; the game does not read it.
+- Claude only fixed one word: "Reveals Last:" -> "Reveals last:" (Horsea, Shiny Pixel).
+
 ## 2026-12-29, version 0.96 (ruling 85)
 - `marks.csv`: the owner's rebalance of the heroes and their new texts; Lugia's reward 0+ (was 3).
 - `commanders.csv`: the owner's thresholds: Charizard 10, Pikachu 9, Meganium 7, Venusaur 15; Typhlosion strikes the leftmost enemy villain.

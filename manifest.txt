@@ -1,15 +1,15 @@
 # Rogues' Gallery online content. Written by the publish tool: do not edit by hand.
-version	35
-game_version	96
+version	36
+game_version	97
 download	https://github.com/twostormsgames/Rogues-Gallery/releases/latest
-message	Version 0.96: reworked grunts and rogues
-file	4ba48b44b4935177360cf6e063ec19003ed570b6595155382002133939f31c7f	31177	CardData/CHANGES.md
+message	Version 0.97: new grunts, heroes and Forretress
+file	9e9742b7cac706b3b5e656634775bf10c655923b819bb1aa0707cfea91a79b31	31755	CardData/CHANGES.md
 file	7883fef1742a3a4a9b252e99d2a25018410159c7c1edf35d65f21e10022e04bb	29555	CardData/art_manifest.csv
 file	ffc56d871388ade58b76f6d2d88cd76c639fa1f907a9068f38a67e31a81a01a4	1002	CardData/commanders.csv
-file	4a1b3d8380324aa8a5fc145abf3cfaed34efce755be452973510e7de6de85ebc	19040	CardData/grunts.csv
-file	12b28924ffdbbc187fd4f5743d6007b99138ab75d96cdfcf25afe178cc489a06	10062	CardData/marks.csv
+file	f9483829d3d5a3abf22107571a5d4445121fd15f2425b2156c9e2daa2af7cd13	19389	CardData/grunts.csv
+file	b1dc32a15d777c2027a810be964721419a2191432d9c5c3ace92351057498701	10094	CardData/marks.csv
 file	acc3478b2a614ca59276fcfc369987a4c23193156bb03832d6f8b83ed3229e9f	531	CardData/rogue_forms.csv
-file	681203bb4157219bb72ab85c274e0d6fc00b5d60f6793fc5599414fddc96883b	34063	CardData/rogues.csv
+file	0631479644fd79350059d866f44588276f64dd1bcf9abe0184463a2ffcc01eaf	34057	CardData/rogues.csv
 file	69175c7d44246fb4bc4b08ea7e52c1c3e4e1a2f41678b6c016a76ff92c92f1ab	7150	CardData/rules.csv
 file	8c0864552e7ddcc5c58e7fe63f1471bd2f9f99428535c2e359cc3da564b550b5	242	CardData/tokens.csv
 file	ba0520181e3d0ebe56f24d18e277d19e097eea176d5c7c2990aade6f848105bf	6885	card-art/locations/bills_house.png
