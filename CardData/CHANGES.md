@@ -2,6 +2,9 @@
 
 The CSVs in this folder started as the hand-off package's `data/` folder. These changes bring them in line with Rules Spec v1.0 (the .docx). Review them and overwrite anything you disagree with.
 
+## 2027-01-01, version 0.98 (ruling 89)
+- `rogues.csv`: Forretress "All heroes and villains here" -> "All other heroes and villains here", as the owner said it does not hurt itself.
+
 ## 2027-01-01, version 0.97 (ruling 87)
 - The owner's changes: 32 grunts, and Forretress in `rogues.csv` (4 HP, "All heroes and villains here lose 1 HP").
 - `marks.csv`, the owner's: Dragonite 3* (global chaos) and 2 cards, rarity 8; Machamp 6 HP, 5 attack, rarity 3; Kabutops shield 2; Omastar 3 HP, shield 3; Kangaskhan and Lapras 1 chaos and 1 card; Suicune 3; rarities Ho-Oh and Lugia 10, Mewtwo 9, Alolan Marowak 3.
